@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>document.documentElement.classList.add('js')</script>
-<title>BioXcel Therapeutics, Inc. (OTC: BTAIQ) | Investor Relations Concept</title>
-<meta name="description" content="An independent design concept for the BioXcel Therapeutics (OTC: BTAIQ) investor relations page. Not affiliated with BioXcel Therapeutics, Inc.; the official IR site is https://ir.bioxceltherapeutics.com/.">
+<title>BioXcel Therapeutics, archived (OTC: BTAIQ) | Investor Relations Concept</title>
+<meta name="description" content="An archived, independent design concept for the BioXcel Therapeutics investor relations page, recording the company before its 2026 asset sale; the company is now BX Liquidation, Inc. and is in liquidation. Not affiliated with BioXcel Therapeutics, Inc.">
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Azeret+Mono:wght@400;500&amp;family=Montserrat:wght@200;300;400;500;600;700;800&amp;family=Open+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&amp;family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
 <style>
 /* mc:tokens */
 :root{
-  /* palette.mjs --brand "#0170b9,#6dcced" --strategy restrained --neutral-hue 258  (restrained)
+  /* palette.mjs --brand "#0170b9,accent-2=#6dcced" --strategy committed --neutral-hue 258  (committed)
      accent   #0170b9 oklch(0.532 0.142 247.7)
      accent-2 #6dcced oklch(0.799 0.101 223)
      measured: white on --accent-ink 7.10:1, --accent-ink on --paper 6.90:1, --text-mid on --tint 5.66:1 */
@@ -27,7 +27,8 @@
   --accent-2-lt:   oklch(0.86 0.081 223);
   --accent-2-ink:  oklch(0.46 0.085 223);
   --ink:           oklch(0.26 0.010 258); /* headings */
-  --deep:          oklch(0.19 0.006 258); /* permanently dark band */
+  --deep:          oklch(0.25 0.060 247.7); /* permanently dark band */
+  --deep-2:        oklch(0.18 0.048 247.7); /* gravest band / footer */
   --paper:         oklch(0.99 0.004 258);
   --card:          oklch(0.996 0.001 258);
   --tint:          oklch(0.965 0.017 247.7); /* .sec-tint band, concept note, card interiors */
@@ -42,8 +43,8 @@
   --blind-k:       oklch(1.00 0.000 0 / 0.85);
   --sheet-neg:     oklch(0.98 0.009 247.7 / 0.05);
   --serif:         'Montserrat', system-ui, sans-serif;
-  --sans:          'Open Sans', system-ui, sans-serif;
-  --mono:          'Azeret Mono', ui-monospace, monospace;
+  --sans:          'Source Serif 4', Georgia, serif;
+  --mono:          'Spline Sans Mono', ui-monospace, monospace;
   --wrap: 1140px; --ease: cubic-bezier(0.22, 1, 0.36, 1);
 }
 /* mc:substrate 9576b9be1505 */
@@ -153,370 +154,222 @@ footer{background:var(--deep);color:oklch(0.76 0.008 var(--Hn));padding:56px 0 2
   .nav-burger span{forced-color-adjust:none;background:CanvasText}
   .table-scroll{border-color:CanvasText}
 }
-/* mc:component stats */
-/* stats: E1 stats band, the snapshot/stats coverage slot, 3 to 5 stats. Band: dark (section.snapshot.sec-dark).
-   Integrity: every .stat carries a .stat-src provenance line or it is not printed; hairlines are the 1px grid gap. */
-.stats-band{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:1px;background:var(--line-d);border:1px solid var(--line-d);border-radius:12px;overflow:hidden}
-.stat{background:var(--deep);padding:24px 20px;display:flex;flex-direction:column;gap:6px}
-.stat-num{font-family:var(--mono);font-size:clamp(1.5rem,3.2vw,2.1rem);font-weight:600;line-height:1;letter-spacing:-.02em;color:#fff;font-variant-numeric:tabular-nums}
-.stat-num em{font-style:normal;color:var(--accent-lt)}
-.stat-label{font-size:.8rem;color:oklch(0.78 0.008 var(--Hn))}
-.stat-src{font-family:var(--mono);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;color:oklch(0.72 0.008 var(--Hn))}
 /* mc:layer */
-/* BioXcel Therapeutics: visible layer. centered-spine, restrained, oversized-type hero, motif-led (one real photo).
-   Montserrat (display, the company's own face) / Open Sans (body, the company's own face) / Azeret Mono (labels).
-   Contrast measured by palette.mjs on tokens.css; see surface.css for the band stocks. */
+/* BioXcel archived concept: prospectus. A closing book: Montserrat display (the company's own face),
+   Source Serif 4 text for a document voice, Spline Sans Mono folios. Committed logo blue; the perforation
+   (a row of punched holes) is the one recurring mark: hero record card, timeline rail, the sale's tear line. */
 
-/* ---- type ---- */
-h1,h2,h3{font-family:var(--serif)}
-h2{font-weight:700;font-size:clamp(2rem,4.6vw,3.6rem);letter-spacing:-.035em;line-height:1.04;text-wrap:balance}
-.nw{white-space:nowrap}
-h3{font-weight:600;letter-spacing:-.015em}
-.sec-head-c{margin-inline:auto;text-align:center;max-width:760px}
-.sec-head-c p{margin-inline:auto}
-.sec-head-c .eyebrow{justify-content:center}
-b{font-weight:700;color:var(--ink)}
-.sec-dark b{color:#fff}
+h1,h2,h3{font-family:var(--serif);letter-spacing:-.02em}
+h2{font-size:clamp(2rem,3.6vw,3.1rem);line-height:1.06;font-weight:500;color:var(--ink);text-wrap:balance;margin:0}
+.sec-dark h2{color:#fff}
+p{text-wrap:pretty}
+body{font-size:1.06rem}
 
-/* ---- tags, source links (the data labels) ---- */
-.tg{display:inline-block;font-family:var(--mono);font-size:.6rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;line-height:1.4;padding:3px 8px;border-radius:4px;vertical-align:.14em;margin-left:3px;white-space:nowrap}
-.tg-f{background:var(--accent-ink);color:#fff}
-.tg-cs{background:transparent;color:var(--accent-ink);box-shadow:inset 0 0 0 1px currentColor}
-.tg-cm{background:var(--accent-2-ink);color:#fff}
-.tg-site{background:var(--tint-2);color:var(--ink)}
-.src{font-family:var(--mono);font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent-ink);text-decoration:underline;text-decoration-color:var(--tint-2);text-underline-offset:3px;margin-left:6px;white-space:nowrap;transition:text-decoration-color .2s var(--ease)}
-.src:hover{text-decoration-color:currentColor}
-.inl{color:var(--accent-ink);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--tint-2)}
-.inl:hover{text-decoration-color:currentColor}
-.sec-dark .tg-f{background:var(--accent-lt);color:var(--deep)}
-.sec-dark .tg-cs{color:var(--accent-lt)}
-.sec-dark .tg-cm{background:var(--accent-2-lt);color:var(--deep)}
-.sec-dark .src,.sec-dark .inl{color:var(--accent-lt);text-decoration-color:var(--line-d)}
-.sec-dark .src:hover,.sec-dark .inl:hover{text-decoration-color:currentColor}
+sup.fn{font-size:.62em;line-height:0;vertical-align:super;margin-left:1px}
+sup.fn a{font-family:var(--mono);font-weight:500;color:var(--accent-ink);text-decoration:none;padding:0 1px}
+sup.fn a:hover{text-decoration:underline}
+.sec-dark sup.fn a,.hero sup.fn a{color:var(--accent-lt)}
+.statement sup.fn a{color:#fff}
+.statement .sheet sup.fn a{color:var(--accent-ink)}
 
-/* ---- hero: the headline is the hero ---- */
-.hero{text-align:center;padding-top:clamp(44px,6.5vw,92px);padding-bottom:clamp(80px,9vw,132px);position:relative;overflow:hidden}
-.hero-wrap{display:flex;flex-direction:column;align-items:center}
-.hero .eyebrow{margin-bottom:26px;justify-content:center;text-align:center;display:block;max-width:none}
-.hero .eyebrow::before{display:none}
-.hero h1{font-size:inherit;letter-spacing:0;line-height:1;max-width:none}
-.h1-name{display:block;font-weight:800;font-size:clamp(2.7rem,11.2vw,8rem);letter-spacing:-.055em;line-height:.9;color:var(--accent-ink)}
-.h1-name span{display:block}
-.h1-sub{display:block;margin:.5em auto 0;max-width:23ch;font-weight:200;font-size:clamp(1.45rem,3.5vw,2.7rem);letter-spacing:-.025em;line-height:1.14;color:var(--ink);text-wrap:balance}
-.hero .lead{margin:30px auto 0;max-width:62ch}
-.hero .notice{margin:38px auto 30px;max-width:860px;width:100%;text-align:left;padding:24px 28px 22px;background:var(--tint);border:1px solid var(--tint-2);border-top:3px solid var(--accent);border-radius:12px}
-.hero .notice h2{font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-ink);line-height:1.5;margin-bottom:14px}
-.hero .notice ol{list-style:none;counter-reset:n;display:grid;gap:12px}
-.hero .notice li{counter-increment:n;position:relative;padding-left:2.2rem;font-size:.94rem;line-height:1.6;color:var(--text)}
-.hero .notice li::before{content:counter(n);position:absolute;left:0;top:.1em;font-family:var(--mono);font-size:.74rem;color:var(--accent-ink);border:1px solid var(--accent-ink);border-radius:50%;width:1.45rem;height:1.45rem;display:grid;place-items:center}
-.cutoff{margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-size:.84rem;line-height:1.6;color:var(--text-mid);max-width:none}
-.hero-cta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
-.hero-pause{min-height:44px}
-.hero-art{width:min(100%,980px);margin-top:44px}
-.hero-svg{width:100%;height:auto;max-height:124px;overflow:visible}
-.motif-steps{fill:none;stroke:var(--accent-ink);stroke-width:2.5;stroke-linejoin:miter;stroke-dasharray:7 9;animation:hm-flow 14s linear infinite}
-.motif-tick{fill:var(--paper);stroke:var(--accent-ink);stroke-width:2.5;animation:hm-tick 5s ease-in-out infinite;animation-delay:calc(var(--i) * -1s)}
-.motif-petline{stroke:var(--ink);stroke-width:1.5;stroke-dasharray:3 5;opacity:.6}
-#hero-motif.paused .motif-steps,#hero-motif.paused .motif-tick{animation-play-state:paused}
-.hero .reveal.in .motif-l1,.hero .reveal.in .motif-l2{animation:motif-rise 1s var(--ease) both}
-.hero .reveal.in .motif-l2{animation-delay:.12s}
-@keyframes motif-rise{from{opacity:0;transform:translateY(.22em)}to{opacity:1;transform:none}}
-@keyframes hm-flow{to{stroke-dashoffset:-64}}
-@keyframes hm-tick{0%,100%{opacity:1}50%{opacity:.35}}
+.folio{display:inline-block;margin-right:.75em;padding-right:.75em;border-right:1px solid currentColor;font-weight:500}
 
-/* ---- snapshot: four filed figures straddling the hero seam ---- */
-.snapshot{padding-top:0;display:flow-root}
-.snapshot .stats-band{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;background:none;border:0;border-radius:0;overflow:visible;margin-top:calc(-1 * clamp(52px,6vw,84px));position:relative;z-index:3}
-.snapshot .stat{background:var(--card);padding:26px 22px 22px;border:1px solid var(--line);border-radius:12px;gap:8px}
-.snapshot .stat-num{font-family:var(--serif);font-weight:300;font-size:clamp(1.6rem,2.6vw,2.2rem);letter-spacing:-.035em;line-height:1.05;color:var(--ink);font-variant-numeric:lining-nums}
-.snapshot .stat-label{font-size:.86rem;line-height:1.45;color:var(--text)}
-.snapshot .stat-src{color:var(--text-mid)}
-.snapshot .stat-src .tg{margin-left:0}
+/* ragged head: heading left, its paragraph right, so no intro stands alone on a wide band */
+.ragged{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:clamp(28px,5vw,80px);align-items:end;margin-bottom:clamp(36px,5vw,56px)}
+.ragged > p{margin:0;max-width:58ch;color:var(--text)}
+.ragged .eyebrow{margin-bottom:14px}
 
-/* ---- the case: ledger, in the 8-Ks' words ---- */
-.case .sec-head{margin-bottom:clamp(28px,4vw,44px)}
-.case .sec-head p{color:oklch(0.84 0.008 258)}
-.ledger{max-width:900px;margin-inline:auto}
-.entry{display:grid;grid-template-columns:minmax(0,210px) minmax(0,1fr);gap:10px clamp(24px,4vw,52px);padding:36px 0;border-top:1px solid var(--line-d)}
-.entry:first-child{border-top:0}
-.entry dt{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
-.e-n{font-family:var(--serif);font-weight:200;font-size:clamp(3rem,6vw,4.6rem);line-height:.9;letter-spacing:-.05em;color:var(--accent-lt)}
-.e-k{font-family:var(--serif);font-weight:600;font-size:1.1rem;line-height:1.25;color:#fff;letter-spacing:-.01em}
-.e-d{font-family:var(--mono);font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:oklch(0.80 0.01 258)}
-.entry dd p{color:oklch(0.9 0.008 258);font-size:1rem;line-height:1.7;max-width:64ch}
-.entry dd p+p,.entry dd ul+p{margin-top:14px}
-.figs{list-style:none;display:grid;gap:10px;margin:14px 0;padding:0}
-.figs li{position:relative;padding-left:22px;color:oklch(0.9 0.008 258);line-height:1.6;max-width:62ch}
-.figs li::before{content:'';position:absolute;left:0;top:.62em;width:10px;height:2px;background:var(--accent-2)}
-.figs b{font-family:var(--serif);font-weight:600;font-size:1.3rem;letter-spacing:-.02em}
-.e-src{margin-top:16px;font-size:.8rem}
-.e-src .tg{margin-left:0}
+/* ---------- hero: copy on seven columns, the status record on five ---------- */
+.hero{position:relative;overflow:hidden;padding:0;isolation:isolate}
+.hero-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(16px,2.4vw,32px);align-items:center;padding:clamp(72px,9vh,104px) 0 clamp(64px,8vh,92px)}
+.hero-copy{grid-column:1/8}
+.archive-note{display:inline-flex;align-items:stretch;margin:0 0 30px;border:1px solid var(--accent-lt);border-radius:4px;overflow:hidden;font:500 .74rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase}
+.an-k{background:var(--accent-lt);color:var(--deep-2);padding:9px 12px}
+.an-v{color:#fff;padding:9px 12px}
+.hero .eyebrow{color:var(--accent-2-lt)}
+.hero .eyebrow::before{background:var(--accent-2-lt)}
+.hero h1{font-size:clamp(2.7rem,5.4vw,4.9rem);line-height:1;font-weight:300;color:#fff;max-width:13ch;margin:0 0 26px}
+.hero h1 em{font-style:normal;font-weight:600;color:var(--accent-lt)}
+.hero .lead{font-size:clamp(1.04rem,1.3vw,1.16rem);line-height:1.62;color:oklch(0.9 0.02 var(--Hn));max-width:56ch;margin:0 0 32px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero .btn-primary{background:var(--accent);border-color:var(--accent)}
+.hero .btn-primary:hover{background:var(--accent-ink)}
 
-/* ---- the company ---- */
-.story-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-bottom:clamp(48px,7vw,96px)}
-.story-copy{display:contents}
-.story-copy p{grid-row:2;font-size:1.02rem;line-height:1.7;max-width:none;border-top:1px solid var(--line);padding-top:20px}
-.plate{margin:0 0 clamp(8px,2vw,24px);grid-column:1/-1;grid-row:1}
-.plate-img{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--tint)}
-.plate-img img{width:100%;height:auto;aspect-ratio:1175/418;object-fit:cover}
-.plate figcaption{margin-top:12px;font-size:.8rem;color:var(--text-mid);line-height:1.5}
-.numrows{list-style:none;max-width:900px;margin-inline:auto;display:grid;padding:0}
-.numrows li{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:8px clamp(20px,4vw,48px);align-items:center;padding:34px 0;border-top:1px solid var(--line)}
-.numrows li:first-child{border-top:0}
-.nr-n{font-family:var(--serif);font-weight:200;font-size:clamp(4rem,11.5vw,9rem);line-height:.82;letter-spacing:-.07em;color:var(--accent-ink)}
-.numrows h3{font-size:clamp(1.25rem,2.2vw,1.65rem);margin-bottom:10px;line-height:1.15}
-.numrows p{max-width:60ch;line-height:1.7}
+/* the record card: a sheet of paper on the navy, its perforation punched through to the band */
+.record{grid-column:8/13;margin:0;position:relative;background:var(--paper);color:var(--text);border-radius:6px;padding:30px 30px 22px;box-shadow:0 30px 60px -30px oklch(0.12 0.04 var(--H) / .7)}
+.rec-k{margin:0 0 6px;font:500 .72rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink)}
+.rec-date{margin:0;font:600 clamp(2.4rem,4.2vw,3.5rem)/1 var(--serif);letter-spacing:-.03em;color:var(--ink)}
+.rec-what{margin:12px 0 0;font-size:1rem;line-height:1.45;color:var(--text)}
+.perf-line{display:block;margin:22px -30px 16px;width:calc(100% + 60px);overflow:visible}
+.perf-line line{stroke:var(--deep);stroke-width:9;stroke-linecap:round;stroke-dasharray:0 17}
+.motif-feed{animation:motif-feed 5s linear infinite}
+@keyframes motif-feed{from{stroke-dashoffset:17}to{stroke-dashoffset:0}}
+.rec-rows{margin:0;display:grid;gap:0}
+.rec-rows div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding:11px 0;border-top:1px solid var(--line)}
+.rec-rows div:first-child{border-top:0}
+.rec-rows dt{font:500 .72rem/1.6 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--text-mid)}
+.rec-rows dd{margin:0;font-size:.98rem;line-height:1.45;color:var(--ink)}
+.record figcaption{margin:14px 0 0;font:400 .68rem/1.5 var(--mono);letter-spacing:.04em;color:var(--text-mid)}
+.motif-toggle{position:absolute;right:14px;bottom:12px;background:none;border:0;padding:6px 4px;min-height:32px;font:400 .68rem/1 var(--mono);letter-spacing:.04em;color:var(--accent-ink);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
 
-/* ---- IGALMI rail ---- */
-.rail{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:0;margin:0 auto;max-width:1140px}
-.rail li{position:relative;padding:38px 18px 0 0}
-.rail li::before{content:'';position:absolute;left:0;top:-2px;width:18px;height:18px;border-radius:50%;background:var(--accent-ink);box-shadow:0 0 0 4px var(--tint)}
-.rail li::after{content:'';position:absolute;left:18px;right:0;top:6px;height:2px;background:var(--accent-ink);opacity:.35}
-.rail li:last-child::before{background:var(--tint);box-shadow:inset 0 0 0 3px var(--accent-ink),0 0 0 4px var(--tint)}
-.rail li:last-child::after{display:none}
-.rail time{display:block;font-family:var(--serif);font-weight:700;font-size:clamp(1.35rem,2vw,1.65rem);letter-spacing:-.04em;color:var(--ink);margin-bottom:10px}
-.rail p{font-size:.92rem;line-height:1.55;color:var(--text);max-width:26ch}
-.rail-src{display:block;margin-top:10px;font-size:.8rem}
-.rail-src .tg{margin-left:0}
-.path-note{margin:clamp(34px,5vw,56px) auto 0;max-width:62ch;text-align:center;font-size:1rem;line-height:1.65;padding-top:22px;border-top:1px solid var(--tint-2)}
+/* ---------- 01 IGALMI: a full-bleed plate, then a ragged row ---------- */
+.igalmi{padding-top:0}
+.plate{margin:0 0 clamp(44px,6vw,72px);position:relative;background:oklch(0.9 0.035 205)}
+.plate img{display:block;width:100%;height:auto;max-height:520px;object-fit:cover;object-position:50% 55%}
+.plate figcaption,.capture figcaption{position:absolute;left:16px;bottom:14px;padding:7px 10px;border-radius:5px;background:oklch(0.18 0.048 247.7 / .84);font:400 .68rem/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#fff}
+.igalmi-text{margin-bottom:0;align-items:start}
+.igalmi-text p{margin:0 0 26px;max-width:58ch}
+.spec{margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--ink)}
+.spec div{padding:14px 14px 0 0}
+.spec dt{font:500 .7rem/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--text-mid)}
+.spec dd{margin:6px 0 0;font:600 1.24rem/1.2 var(--serif);letter-spacing:-.01em;color:var(--accent-ink)}
 
-/* ---- financials ---- */
-.fins .table-scroll{max-width:1000px;margin-inline:auto}
-.fins .table-scroll+.fin-note,.fins .fin-note+.table-scroll{margin-top:28px}
-.fins .fin-note{max-width:900px;margin-inline:auto;margin-top:22px;font-size:.95rem;line-height:1.7}
-table.fin caption .tg{margin-left:6px}
-table.fin thead th.num{text-align:right}
-table.fin tr.focal th,table.fin tr.focal td{background:var(--tint);border-bottom-color:var(--tint-2)}
-table.fin tr.focal th{font-weight:700;color:var(--ink)}
-table.fin tr.focal td.num{font-size:1.04rem;font-weight:600}
-table.fin th[scope="row"]{font-weight:500;color:var(--text)}
-table.fin tbody tr:last-child th{border-bottom:none}
-.fins table.fin{min-width:640px}
-.gc{margin:clamp(34px,5vw,56px) auto 0;max-width:900px;padding:30px clamp(22px,4vw,40px);background:var(--card);border:1px solid var(--line);border-radius:14px}
-.gc h3{font-family:var(--mono);font-weight:500;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:14px}
-.gc p{font-size:1.02rem;line-height:1.72;color:var(--text);max-width:none}
-.gc p+p{margin-top:.85em}
-.gc .gc-src{margin-top:14px;font-size:.8rem}
-.gc .gc-src .tg{margin-left:0}
+/* ---------- 02 at-home: the timeline rail ---------- */
+.tl{position:relative}
+.tl-rail{display:block;overflow:visible;margin-bottom:22px}
+.tl-rail .rail{stroke:var(--tint-2);stroke-width:3}
+.tl-rail .rail-done{stroke:var(--accent);stroke-width:3;stroke-dasharray:0 0}
+.motif-rail{animation:motif-rail 2.4s var(--ease) both}
+@keyframes motif-rail{from{opacity:.25}to{opacity:1}}
+.tl-rail .node{fill:var(--accent);stroke:var(--tint);stroke-width:4}
+.tl-rail .node.handed{fill:var(--tint);stroke:var(--accent-ink);stroke-width:2.5;stroke-dasharray:3 3}
+.tl-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));column-gap:clamp(16px,2.4vw,32px)}
+.tl-list li{min-width:0}
+.tl-d{margin:0 0 10px;font:500 .78rem/1.4 var(--mono);letter-spacing:.06em;color:var(--accent-ink)}
+.tl-d span{margin-left:6px;color:var(--text-mid);font-weight:400;text-transform:uppercase;font-size:.64rem;letter-spacing:.12em}
+.tl-t{margin:0 0 8px;font:600 1.22rem/1.22 var(--serif);letter-spacing:-.01em;color:var(--ink)}
+.tl-n{margin:0;font-size:.95rem;line-height:1.5;color:var(--text-mid)}
 
-/* ---- the amendments: the signature ---- */
-.amend .sec-head p{color:oklch(0.84 0.008 258)}
-.stairfig{margin:0 auto clamp(28px,4vw,44px);max-width:1100px}
-.stair{width:100%;height:auto;overflow:visible}
-.stop-a{stop-color:var(--accent-lt);stop-opacity:.34}
-.stop-b{stop-color:var(--accent-lt);stop-opacity:.02}
-.ch-area{fill:url(#stfill)}
-.ch-line{fill:none;stroke:var(--accent-lt);stroke-width:3.2;stroke-linejoin:miter;stroke-dasharray:1;stroke-dashoffset:0}
-.ch-dot{fill:var(--deep);stroke:var(--accent-lt);stroke-width:2.6}
-.ch-grid{stroke:oklch(1 0 0 / .13);stroke-width:1}
-.ch-tick{stroke:oklch(1 0 0 / .4);stroke-width:1}
-.ch-bar{fill:var(--accent-2)}
-.ch-pet{stroke:oklch(0.97 0.004 258);stroke-width:1.6;stroke-dasharray:5 6}
-.ch-h,.ch-name,.ch-yl,.ch-tl,.ch-rl,.ch-dl,.ch-petl,.ch-val{font-family:var(--mono)}
-/* a dark halo knocks the petition line out behind the labels it crosses */
-.ch-dl,.ch-val,.ch-name,.ch-petl{paint-order:stroke;stroke:var(--deep);stroke-width:5px;stroke-linejoin:round}
-.ch-h{font-size:11.5px;letter-spacing:.1em;fill:oklch(0.80 0.01 258)}
-.ch-name{font-size:10.5px;letter-spacing:.08em;fill:oklch(0.80 0.01 258)}
-.ch-val{font-size:18px;font-weight:500;letter-spacing:-.02em;fill:#fff}
-.ch-yl,.ch-tl,.ch-rl{font-size:10.5px;letter-spacing:.06em;fill:oklch(0.78 0.01 258)}
-.ch-dl{font-size:12px;font-weight:500;letter-spacing:.04em;fill:#fff}
-.ch-petl{font-size:10.5px;font-weight:500;letter-spacing:.1em;fill:#fff}
-.ch-dot{transform-box:fill-box;transform-origin:center}
-.stairfig.in .motif-line{animation:st-draw 2s var(--ease)}
-.stairfig.in .motif-dot{animation:motif-pop .55s var(--ease) both;animation-delay:calc(var(--i) * .32s + .5s)}
-@keyframes motif-pop{from{opacity:0;transform:scale(.2)}to{opacity:1;transform:none}}
-@keyframes st-draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
-.stairfig figcaption{margin-top:14px;font-size:.84rem;line-height:1.6;color:oklch(0.82 0.008 258);max-width:78ch}
-.stairfig figcaption .tg{margin-left:4px}
-.amend .table-scroll{max-width:1100px;margin-inline:auto}
-/* the table plate is light stock inside a dark band: restore the light-stock link and tag styles */
-.sec-dark .table-scroll .src,.sec-dark .table-scroll .inl{color:var(--accent-ink);text-decoration-color:var(--tint-2)}
-.sec-dark .table-scroll .tg-f{background:var(--accent-ink);color:#fff}
-.sec-dark .table-scroll .tg-cs{color:var(--accent-ink)}
-.sec-dark .table-scroll .tg-cm{background:var(--accent-2-ink);color:#fff}
-.amend table.fin th,.amend table.fin td{color:var(--text)}
-.amend table.fin th[scope="row"],.amend table.fin thead th{color:var(--ink)}
-.amtable{min-width:780px;font-size:.88rem}
-.amtable th,.amtable td{vertical-align:top}
-.amtable .mc{min-width:210px}
-.mc-v{font-family:var(--mono);font-weight:500;color:var(--ink)}
-.mc-was{font-size:.78rem;color:var(--text-mid)}
-.mc-bar{display:block;height:6px;margin-top:8px;border-radius:3px;background-color:var(--tint-2)}
-.amtable .srcc .src{margin-left:0}
-.also{max-width:900px;margin:clamp(34px,5vw,56px) auto 0}
-.also h3{font-family:var(--mono);font-weight:500;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-lt);margin-bottom:14px}
-.also ul{list-style:none;display:grid;gap:12px;padding:0}
-.also li{position:relative;padding-left:22px;color:oklch(0.9 0.008 258);line-height:1.65;font-size:.95rem}
-.also li::before{content:'';position:absolute;left:0;top:.7em;width:10px;height:2px;background:var(--accent-2)}
+/* ---------- 03 the sale: one sheet torn along the perforation ---------- */
+.sale{color:#fff}
+.sale h2{color:#fff}
+.sale .eyebrow{color:#fff}
+.sale .eyebrow::before{background:#fff}
+.sale .ragged > p{color:oklch(0.97 0.012 var(--H))}
+.perf{display:grid;grid-template-columns:minmax(0,7fr) 22px minmax(0,4fr);align-items:stretch;filter:drop-shadow(0 26px 40px oklch(0.18 0.05 var(--H) / .35))}
+.sheet{background:var(--paper);color:var(--text);padding:clamp(26px,3.4vw,44px)}
+.sheet.sold{border-radius:6px 0 0 6px}
+.sheet.kept{border-radius:0 6px 6px 0;background:oklch(0.95 0.035 223)}
+.sheet.sold{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(24px,3vw,40px);align-items:end}
+.sh-k{margin:0 0 14px;font:500 .74rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink)}
+.sh-big{margin:0;font:600 clamp(3.6rem,7.4vw,6.6rem)/.9 var(--serif);letter-spacing:-.045em;color:var(--accent-ink)}
+.sh-sub{margin:14px 0 0;font-size:1rem;line-height:1.45;color:var(--text-mid);max-width:36ch}
+.sh-list{list-style:none;margin:0;padding:0}
+.sh-list li{padding:11px 0;border-top:1px solid var(--line);font-size:1rem;line-height:1.45;color:var(--ink)}
+.sh-list strong{font-family:var(--serif);font-weight:600}
+.tear{display:block;width:22px;height:100%;background:linear-gradient(to right,var(--paper) 0 50%,oklch(0.95 0.035 223) 50% 100%);overflow:visible}
+.tear line{stroke:var(--accent);stroke-width:10;stroke-linecap:round;stroke-dasharray:0 18}
+.tear .tear-h{display:none}
+.terms{margin:clamp(30px,4vw,44px) 0 0;display:grid;grid-template-columns:minmax(0,7fr) 22px minmax(0,4fr);font-size:1rem;line-height:1.62;color:oklch(0.97 0.012 var(--H))}
+.terms p{margin:0;max-width:64ch}
+.terms p+p{grid-column:3;padding-left:clamp(26px,3.4vw,44px)}
 
-/* ---- filings, contact ---- */
-.filings .table-scroll{max-width:1100px;margin-inline:auto}
-.filtable{min-width:760px;font-size:.9rem}
-.filtable td.d{font-family:var(--mono);font-size:.78rem;white-space:nowrap;color:var(--text-mid)}
-.filtable td.f{font-family:var(--mono);font-size:.78rem;color:var(--ink)}
-.filtable .srcc{white-space:nowrap}
-.filtable .srcc .src{margin-left:0;margin-right:10px}
-.contact-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:1100px;margin-inline:auto}
-.contact-col{padding:6px clamp(20px,3vw,40px);border-left:1px solid var(--line);display:flex;flex-direction:column;align-items:flex-start;gap:12px}
-.contact-col:first-child{border-left:0;padding-left:0}
-.contact-col h3{font-size:1.15rem}
-.contact-col p{font-size:.95rem;line-height:1.65;color:var(--text);flex:1}
+/* ---------- 04 archive: the homepage as captured ---------- */
+.capture{margin:0;position:relative;border:1px solid var(--tint-2);border-radius:6px;overflow:hidden;box-shadow:0 24px 48px -32px oklch(0.25 0.06 var(--H) / .45)}
+.capture img{display:block;width:100%;height:auto}
 
-/* ---- footer ---- */
-.foot-brand{display:inline-block;background:var(--paper);padding:10px 16px;border-radius:10px;margin-bottom:22px}
-.foot-brand img{width:135px;height:40px}
-.footer-links{list-style:none;display:flex;flex-wrap:wrap;gap:6px 28px;padding:0;margin-bottom:22px}
-.footer-links a{color:oklch(0.9 0.008 258);text-decoration:underline;text-decoration-color:var(--line-d);text-underline-offset:4px;font-size:.9rem}
-.footer-links a:hover{text-decoration-color:currentColor}
-.method{font-size:.8rem;line-height:1.7;color:oklch(0.76 0.008 258);max-width:98ch}
+/* ---------- 05 status: copy left, the ledger right ---------- */
+.status-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:clamp(28px,5vw,80px);align-items:start}
+.status-copy p{max-width:48ch;margin:22px 0 28px;color:oklch(0.9 0.02 var(--Hn))}
+.status-cta{display:flex;flex-wrap:wrap;gap:12px}
+.ledger{margin:0;border-top:2px solid var(--accent-lt)}
+.ledger div{display:grid;grid-template-columns:7em minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line-d)}
+.ledger dt{font:500 .72rem/1.7 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent-lt)}
+.ledger dd{margin:0;font-size:1rem;line-height:1.5;color:#fff}
 
-/* ---- responsive ---- */
-@media (max-width:1000px){
-  .snapshot .stats-band{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .rail{grid-template-columns:minmax(0,1fr);gap:0;max-width:560px}
-  .rail li{padding:0 0 30px 38px}
-  .rail li::before{top:2px}
-  .rail li::after{left:6px;right:auto;top:18px;bottom:-2px;width:2px;height:auto}
-  .rail p{max-width:none}
-  .contact-grid{grid-template-columns:minmax(0,1fr);gap:30px}
-  .contact-col,.contact-col:first-child{border-left:0;padding:0 0 28px;border-bottom:1px solid var(--line)}
-  .contact-col:last-child{border-bottom:0}
-}
+/* ---------- footer ---------- */
+footer{background:var(--deep-2)}
+.foot-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding-bottom:26px;border-bottom:1px solid var(--line-d)}
+.foot-logo{height:34px;width:auto;display:block}
+.footer-links{display:flex;flex-wrap:wrap;gap:8px 22px;margin:0;max-width:none}
+.footer-links a{color:oklch(0.92 0.02 var(--H));font-size:.86rem;text-decoration:underline;text-underline-offset:3px}
+.sources-wrap{margin:28px 0 26px;padding-bottom:22px;border-bottom:1px solid oklch(1 0 0 / .12)}
+.sources-h{font-family:var(--mono);font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:oklch(0.86 0.03 var(--H));margin:0 0 10px}
+.sources{margin:0;padding-left:1.6em;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px;row-gap:6px;font-size:.8rem;line-height:1.5;color:oklch(0.84 0.02 var(--Hn))}
+.sources li{scroll-margin-top:96px}
+.sources li:target{color:#fff}
+.sources a{color:#fff;text-decoration:underline;text-underline-offset:2px}
+.fls{font-size:.8rem;line-height:1.6;color:oklch(0.82 0.02 var(--Hn));max-width:none;margin:0 0 22px}
+
+/* ---------- responsive ---------- */
 @media (max-width:900px){
-  .stair,.chart-only{display:none}
-  .stairfig figcaption{margin-top:0}
-  .story-grid{grid-template-columns:minmax(0,1fr)}
-  .story-copy p{grid-row:auto}
+  .hero-copy,.record{grid-column:1/-1}
+  .record{margin-top:44px}
+  .ragged,.status-grid{grid-template-columns:minmax(0,1fr);row-gap:18px}
+  .ledger{margin-top:34px}
+  .tl-list{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:30px}
+  .tl-rail{display:none}
+  .tl-list li{padding-top:16px;background:linear-gradient(var(--accent),var(--accent)) 0 0/36px 3px no-repeat}
+  .perf{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 22px auto}
+  .sheet.sold{border-radius:6px 6px 0 0}
+  .sheet.kept{border-radius:0 0 6px 6px}
+  .tear{width:100%;height:22px;background:linear-gradient(to bottom,var(--paper) 0 50%,oklch(0.95 0.035 223) 50% 100%)}
+  .sheet.sold{grid-template-columns:minmax(0,1fr);row-gap:24px}
+  .terms{grid-template-columns:minmax(0,1fr);row-gap:16px}
+  .terms p+p{grid-column:1;padding-left:0}
+  .capture figcaption{position:static;display:block;border-radius:0;line-height:1.4}
+  .tear .tear-v{display:none}
+  .tear .tear-h{display:inline}
+  .sources{grid-template-columns:minmax(0,1fr)}
 }
-@media (max-width:700px){
-  .entry{grid-template-columns:minmax(0,1fr);padding:28px 0}
-  .entry dt{flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:4px 14px}
-  .e-n{font-size:2.6rem}
-  .numrows li{grid-template-columns:minmax(0,1fr);align-items:start}
-  .nr-n{font-size:4.2rem}
-  .hero .notice{padding:20px 18px 18px}
-  .hero .notice li{padding-left:2rem}
-  .snapshot .stats-band{grid-template-columns:minmax(0,1fr);margin-top:-44px}
-  /* every data table becomes stacked records on phones: the record title, then label and value rows (no sideways scroll) */
-  table.fin.stack,.fins table.fin.stack{min-width:0;width:100%;font-size:.88rem}
-  table.fin.stack thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-  table.fin.stack tbody,table.fin.stack tr{display:block}
-  table.fin.stack tr{padding:16px 18px;border-bottom:1px solid var(--line)}
-  table.fin.stack tbody tr:last-child{border-bottom:0}
-  table.fin.stack th,table.fin.stack td{display:grid;grid-template-columns:minmax(0,118px) minmax(0,1fr);gap:4px 12px;padding:5px 0;border:0;text-align:left;white-space:normal}
-  table.fin.stack th[scope="row"]{display:block;padding:0 0 6px;font-family:var(--serif);font-weight:700;font-size:1.02rem;color:var(--ink)}
-  table.fin.stack td::before{content:attr(data-label);font-family:var(--mono);font-size:.6rem;letter-spacing:.08em;text-transform:uppercase;color:var(--text-mid);padding-top:.3em}
-  table.fin.stack td.num{text-align:left}
-  table.fin.stack caption{white-space:normal}
-  .amtable .mc{min-width:0}
-  table.fin.stack td.srcc{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
-  table.fin.stack td.srcc::before{flex:0 0 118px}
-  .filtable .srcc .src{margin-right:0}
-  table.fin.stack td.mc,table.fin.stack td[data-label="Deal deadline"]{display:block}
-  table.fin.stack td.mc::before,table.fin.stack td[data-label="Deal deadline"]::before{display:block;margin-bottom:3px}
-  .filtable td.d,.filtable td.f{white-space:normal}
+@media (max-width:560px){
+  .tl-list{grid-template-columns:minmax(0,1fr)}
+  .spec{grid-template-columns:minmax(0,1fr)}
+  .spec div{display:grid;grid-template-columns:7em minmax(0,1fr);align-items:baseline;padding:12px 0;border-bottom:1px solid var(--line)}
+  .spec dd{margin:0}
+  .record{padding:24px 22px 20px}
+  .perf-line{margin:20px -22px 14px;width:calc(100% + 44px)}
+  .rec-rows div,.ledger div{grid-template-columns:minmax(0,1fr);gap:4px}
+  .plate img{min-height:200px}
+  .archive-note{flex-wrap:wrap}
 }
-@media print{.hero-art,.hero-pause{display:none} .stair{display:block}}
 /* mc:surface */
-/* BioXcel Therapeutics: surface system. Four stocks, each ruled differently, derived from the page's own signature
-   (a chart on a calendar scale): printed ink on white, blind white ruling on tint, negative ruling on the dark charts,
-   and a plain darker ledger for the gravest band (the case). No glow, no blur, no new hue.
-   Polarity flip (ir-build.md 5a): dark ruling on white stock, BLIND WHITE on the tint, white at very low alpha on dark.
-   Layer order on light stock: washes first (on top), ruling last (under). Trim rules sit 11px inside each band edge,
-   unreachable by text because .wrap is 100% - 44px (a 22px gutter). */
-:root{
-  --edge:        oklch(0.30 0.010 258 / 0.26);   /* printed trim on white stock */
-  --edge-w:      oklch(1.00 0.000 0 / 0.85);     /* blind white trim on tint */
-  --edge-n:      oklch(0.98 0.009 247.7 / 0.16); /* negative trim on dark */
-  --grave:       oklch(0.145 0.006 258);         /* the case: the darkest stock on the page */
-  --sheet-edge:  oklch(0.40 0.106 247.7 / 0.26);
-  --blind:       oklch(1.00 0.000 0 / 0.5);
-  --blind-k:     oklch(1.00 0.000 0 / 0.85);
-  --sheet-neg:   oklch(0.98 0.009 247.7 / 0.05);
-}
+/* Surface system, derived from the signature (the perforation) and the prospectus archetype.
+   Light stock: a cool head wash over ledger margin rules 11px inside each edge.
+   Tinted stock: blind white ledger lines, 34px apart, under a soft top-left sheen.
+   Hero: the logo's navy, a sky bloom behind the record card, a row of punched holes along the foot.
+   Sale band: the logo's blue drench, a deeper blue bloom (kept dark so white text holds 4.5:1) and faint ink ruling.
+   Status: the deep navy with a blue bloom behind the ledger. */
 
-/* 1. white stock: a tint head wash, printed trim; the hero adds one wide brand field behind the headline */
 .sec-white{
   background-color:var(--paper);
   background-image:
-    linear-gradient(to bottom,var(--tint) 0,var(--paper) 230px),
-    linear-gradient(var(--edge),var(--edge)),
-    linear-gradient(var(--edge),var(--edge));
-  background-repeat:no-repeat;
-  background-position:0 0,11px 0,calc(100% - 11px) 0;
+    linear-gradient(to bottom,var(--tint) 0,oklch(0.99 0.004 258 / 0) 200px),
+    linear-gradient(var(--sheet-edge),var(--sheet-edge)),
+    linear-gradient(var(--sheet-edge),var(--sheet-edge));
   background-size:100% 100%,1px 100%,1px 100%;
-}
-.hero.sec-white{
-  background-image:
-    radial-gradient(60% 46% at 50% 0%,var(--accent-lo),transparent 72%),
-    linear-gradient(to bottom,var(--tint) 0,var(--paper) 380px),
-    linear-gradient(var(--edge),var(--edge)),
-    linear-gradient(var(--edge),var(--edge));
-  background-position:0 0,0 0,11px 0,calc(100% - 11px) 0;
-  background-size:100% 100%,100% 100%,1px 100%,1px 100%;
-}
+  background-position:0 0,11px 0,calc(100% - 11px) 0;
+  background-repeat:no-repeat}
 
-/* 2. tint stock: BLIND WHITE ledger, 19px minor and 95px major (white lifts the text, it never costs contrast), white trim */
 .sec-tint{
   background-color:var(--tint);
   background-image:
-    linear-gradient(var(--edge-w),var(--edge-w)),
-    linear-gradient(var(--edge-w),var(--edge-w)),
-    linear-gradient(to right,var(--blind-k) 0 1px,transparent 1px),
-    linear-gradient(to right,var(--blind) 0 1px,transparent 1px);
-  background-repeat:no-repeat,no-repeat,repeat,repeat;
-  background-position:11px 0,calc(100% - 11px) 0,calc(50% + 47.5px) 0,calc(50% + 9.5px) 0;
-  background-size:1px 100%,1px 100%,95px 100%,19px 100%;
-}
+    radial-gradient(60% 70% at 12% 0,oklch(1 0 0 / .6),transparent 70%),
+    repeating-linear-gradient(to bottom,transparent 0 33px,var(--blind) 33px 34px)}
 
-/* 3. dark charts: negative ruling on the calendar rhythm, 28px minor and 140px major, negative trim */
-.sec-dark{
+.hero.sec-dark{
   background-color:var(--deep);
   background-image:
-    linear-gradient(to right,oklch(0.98 0.009 247.7 / 0.075) 0 1px,transparent 1px),
-    linear-gradient(to right,var(--sheet-neg) 0 1px,transparent 1px),
-    linear-gradient(var(--edge-n),var(--edge-n)),
-    linear-gradient(var(--edge-n),var(--edge-n));
-  background-repeat:repeat,repeat,no-repeat,no-repeat;
-  background-position:calc(50% + 70px) 0,calc(50% + 14px) 0,11px 0,calc(100% - 11px) 0;
-  background-size:140px 100%,28px 100%,1px 100%,1px 100%;
-}
+    radial-gradient(40% 60% at 80% 50%,oklch(0.799 0.101 223 / .2),transparent 70%),
+    radial-gradient(70% 90% at 0 0,oklch(0.18 0.048 247.7 / .85),transparent 70%),
+    radial-gradient(circle at 9px 9px,var(--deep-2) 0 4px,transparent 4.6px);
+  background-size:100% 100%,100% 100%,18px 18px;
+  background-position:0 0,0 0,0 calc(100% - 26px);
+  background-repeat:no-repeat,no-repeat,repeat-x}
 
-/* 4. the gravest band: its own stock, darker than every other band, plain horizontal ledger lines, nothing else.
-   Horizontal rules at 3.5% white leave the text tokens untouched (lines fall between text lines at 46px). */
-.sec-grave{
-  background-color:var(--grave);
+.statement{
+  background-color:var(--accent);
+  color:#fff;
   background-image:
-    linear-gradient(to bottom,oklch(0.98 0.009 247.7 / 0.035) 0 1px,transparent 1px),
-    linear-gradient(var(--edge-n),var(--edge-n)),
-    linear-gradient(var(--edge-n),var(--edge-n));
-  background-repeat:repeat,no-repeat,no-repeat;
-  background-position:0 0,11px 0,calc(100% - 11px) 0;
-  background-size:100% 46px,1px 100%,1px 100%;
-}
+    radial-gradient(55% 80% at 6% 0,oklch(0.44 0.12 247.7 / .45),transparent 70%),
+    radial-gradient(45% 70% at 100% 100%,oklch(0.25 0.06 247.7 / .3),transparent 70%),
+    repeating-linear-gradient(to bottom,transparent 0 33px,oklch(0.25 0.06 247.7 / .07) 33px 34px)}
 
-/* the share-of-original bar in the amendments table: a gradient used as a flat fill, width from the filed ratio */
-.mc-bar{
-  background-image:linear-gradient(var(--accent-ink),var(--accent-ink));
-  background-repeat:no-repeat;
-  background-position:0 0;
-  background-size:var(--w) 100%;
-}
-
-/* table plates stay opaque; no ruling behind data (verify.sh checks .table-scroll) */
-.table-scroll{background:var(--card)}
-
-@media print{
-  .sec-white,.sec-tint,.sec-dark,.sec-grave,.mc-bar{background-image:none}
-  .sec-grave,.sec-dark{background-color:#fff;color:#111}
-  .sec-grave *,.sec-dark *{color:#111!important;fill:#111}
-  .mc-bar{background-color:#555}
-}
-@media (forced-colors:active){
-  /* background-image is dropped in forced colours; the bands keep their edges instead */
-  .sec-white,.sec-tint,.sec-dark,.sec-grave{border-block:1px solid CanvasText}
-  .mc-bar{background-color:Highlight}
-}
+.status.sec-dark{
+  background-color:var(--deep);
+  background-image:
+    radial-gradient(50% 70% at 100% 0,oklch(0.532 0.142 247.7 / .3),transparent 70%),
+    radial-gradient(40% 60% at 0 100%,oklch(0.18 0.048 247.7 / .8),transparent 70%)}
 </style>
 </head>
 <body>
@@ -525,19 +378,18 @@ table.fin tbody tr:last-child th{border-bottom:none}
 
 <header class="site-nav">
   <div class="wrap nav-inner">
-    <a class="nav-brand" href="#hero"><span class="nav-logo"><img src="img/logo.png" alt="BioXcel Therapeutics" width="135" height="40"></span><span class="nav-tick">OTC: BTAIQ</span></a>
+    <a class="nav-brand" href="#hero"><span class="nav-logo"><img src="img/logo.png" alt="BioXcel Therapeutics" width="135" height="40"></span><span class="nav-tick">Archived</span></a>
     <nav aria-label="Primary">
       <button class="nav-burger" id="nav-burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
         <span></span><span></span><span></span>
       </button>
       <ul class="nav-links" id="nav-links">
-        <li><a href="#case">The case</a></li>
-        <li><a href="#story">Company</a></li>
-        <li><a href="#path">IGALMI</a></li>
-        <li><a href="#financials">Financials</a></li>
-        <li><a href="#amendments">Amendments</a></li>
-        <li><a href="#filings">Filings</a></li>
-        <li><a class="btn btn-primary" href="#contact">Contact IR <span class="arw" aria-hidden="true">-&gt;</span></a></li>
+        <li><a href="#igalmi">IGALMI®</a></li>
+        <li><a href="#at-home">At home</a></li>
+        <li><a href="#sale">The sale</a></li>
+        <li><a href="#record">Archive</a></li>
+        <li><a href="#status">Status</a></li>
+        <li><a class="btn btn-primary" href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001720893&amp;type=&amp;dateb=&amp;owner=include&amp;count=40" target="_blank" rel="noopener">SEC filings <span class="arw" aria-hidden="true">-&gt;</span></a></li>
       </ul>
     </nav>
   </div>
@@ -545,319 +397,156 @@ table.fin tbody tr:last-child th{border-bottom:none}
 
 <main id="main" tabindex="-1">
 
-<!-- ============ 00 HERO (oversized type, light). Identity first; the read-first notice is always visible and carries no .reveal ============ -->
-<section id="hero" class="hero sec-white" aria-labelledby="hero-h">
-  <div class="wrap hero-wrap">
-    <p class="eyebrow reveal"><span class="nw">BioXcel Therapeutics, Inc.</span> &middot; <span class="nw">OTC: BTAIQ</span> &middot; <span class="nw">New Haven, Connecticut</span></p>
-    <h1 id="hero-h" class="reveal" style="--d:.05s"><span class="h1-name"><span class="motif-l1">BioXcel</span> <span class="motif-l2">Therapeutics</span></span> <span class="h1-sub">says it develops neuroscience medicines with artificial intelligence. It filed for Chapter 11 on Aug 27, 2026.</span></h1>
-    <p class="lead reveal" style="--d:.1s">The company calls itself &ldquo;a biopharmaceutical company built on artificial intelligence&rdquo; to &ldquo;develop transformative medicines in neuroscience.&rdquo; The company announced on Apr 6, 2022 that the FDA approved its medicine IGALMI&reg; (dexmedetomidine) sublingual film for the acute treatment of agitation associated with schizophrenia or bipolar I or II disorder in adults. <span class="tg tg-cs">Company statement</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926036214/btai-20251231x10k.htm" target="_blank" rel="noopener">10-K</a></p>
-    <div class="notice" role="note">
-      <h2>Read first: four things the filings say</h2>
-      <ol>
-        <li>On Aug 27, 2026, BioXcel Therapeutics and its subsidiaries OnkosXcel Therapeutics, LLC and OnkosXcel Employee Holdings, LLC &ldquo;each filed voluntary petitions for relief under Chapter 11 of the Bankruptcy Code&rdquo; in the U.S. Bankruptcy Court for the District of Delaware. <span class="tg tg-f">Filed</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926102570/tm2624233d1_8k.htm" target="_blank" rel="noopener">8-K</a></li>
-        <li>The company says its objective in the cases is &ldquo;to maximize value for its stakeholders, which may be achieved through the sale of all or substantially all assets to the highest bidder or bidders.&rdquo; <span class="tg tg-cs">Company statement</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926102570/tm2624233d1_8k.htm" target="_blank" rel="noopener">8-K</a></li>
-        <li>On Aug 31, 2026 Nasdaq told the company it had determined to delist the common stock, with trading to be suspended at the opening of business on Sep 8, 2026. The company says it &ldquo;does not intend to appeal.&rdquo; <span class="tg tg-f">Filed</span> <span class="tg tg-cs">Company statement</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926104106/tm2624539d1_8k.htm" target="_blank" rel="noopener">8-K</a></li>
-        <li>The Form 10-Q for the quarter ended June 30, 2026 reports &ldquo;substantial doubt about the Company&rsquo;s ability to continue as a going concern for a period of at least 12 months from the issuance date of the financial statements included in this Quarterly Report.&rdquo; The 10-K and the Forms 10-Q for September 30, 2025 and March 31, 2026 report the same assessment. <span class="tg tg-f">Filed</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926095965/btai-20260630x10q.htm" target="_blank" rel="noopener">10-Q Jun 30, 2026</a> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926036214/btai-20251231x10k.htm" target="_blank" rel="noopener">10-K 2025</a> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926061769/btai-20260331x10q.htm" target="_blank" rel="noopener">10-Q Mar 31, 2026</a> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465925109880/btai-20250930x10q.htm" target="_blank" rel="noopener">10-Q Sep 30, 2025</a></li>
-      </ol>
-      <p class="cutoff">Cut-off: this page uses filings through September 1, 2026, the newest on EDGAR when it was last checked on October 19, 2026. Later court filings, auction results and sale orders are not shown. <a class="inl" href="#case">Read the case</a></p>
-    </div>
-    <div class="hero-cta reveal" style="--d:.2s">
-      <a class="btn btn-primary" href="#case">Read the case <span class="arw" aria-hidden="true">&rarr;</span></a>
-      <a class="btn btn-ghost" href="https://ir.bioxceltherapeutics.com/" target="_blank" rel="noopener">Official investor site <span class="arw" aria-hidden="true">&nearr;</span></a>
-      <button class="btn btn-ghost hero-pause" type="button" data-motif-toggle aria-pressed="false">Pause motion</button>
-    </div>
-    <div class="hero-art" aria-hidden="true"><svg id="hero-motif" class="hero-svg" viewBox="0 0 1000 120" role="img" aria-labelledby="hm-t hm-d" focusable="false"><title id="hm-t">The covenant steps, small</title><desc id="hm-d">A stepped line drawn from the five minimum cash liquidity figures in the lenders' amendments, with a dashed line at the August 27, 2026 petition date. The same drawing is shown in full, with its figures, further down the page.</desc><path class="motif-steps" d="M20 12 L219.5 12 L219.5 48.8 L568.6 48.8 L568.6 58 L693.2 58 L693.2 81.9 L867.8 81.9 L867.8 102.2 L980 102.2"/><circle class="motif-tick" style="--i:0" cx="219.5" cy="48.8" r="4.5"/><circle class="motif-tick" style="--i:1" cx="568.6" cy="58" r="4.5"/><circle class="motif-tick" style="--i:2" cx="693.2" cy="81.9" r="4.5"/><circle class="motif-tick" style="--i:3" cx="867.8" cy="102.2" r="4.5"/><line class="motif-petline" x1="905.2" y1="4" x2="905.2" y2="116"/></svg></div>
-  </div>
-</section>
-
-<!-- ============ 01 SNAPSHOT (tint): four filed figures, each with its date and filing ============ -->
-<section id="snapshot" class="snapshot sec-tint" aria-label="Key figures">
-  <div class="wrap">
-    <div class="stats-band">
-      <div class="stat reveal" style="--d:.04s">
-        <span class="stat-num">Aug 27, 2026</span>
-        <span class="stat-label">Chapter 11 petitions filed in the District of Delaware</span>
-        <span class="stat-src"><span class="tg tg-f">Filed</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926102570/tm2624233d1_8k.htm" target="_blank" rel="noopener">8-K</a></span>
-      </div>
-      <div class="stat reveal" style="--d:.1s">
-        <span class="stat-num">$12.8M</span>
-        <span class="stat-label">Cash and cash equivalents at June 30, 2026</span>
-        <span class="stat-src"><span class="tg tg-f">Filed</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926095965/btai-20260630x10q.htm" target="_blank" rel="noopener">10-Q</a></span>
-      </div>
-      <div class="stat reveal" style="--d:.16s">
-        <span class="stat-num">$107.2M</span>
-        <span class="stat-label">Total debt liability at June 30, 2026: Credit Agreement plus interest paid in kind, before discounts</span>
-        <span class="stat-src"><span class="tg tg-f">Filed</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926095965/btai-20260630x10q.htm" target="_blank" rel="noopener">10-Q</a></span>
-      </div>
-      <div class="stat reveal" style="--d:.22s">
-        <span class="stat-num">Nov 14, 2026</span>
-        <span class="stat-label">FDA target action date for the IGALMI at-home application, as the company announced it</span>
-        <span class="stat-src"><span class="tg tg-cs">Company statement</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926038174/tm2610820d1_8k.htm" target="_blank" rel="noopener">8-K</a></span>
+<section id="hero" class="hero sec-dark">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="archive-note"><span class="an-k">Archived concept</span><span class="an-v">The company is in liquidation</span></p>
+      <p class="eyebrow">BioXcel Therapeutics &middot; New Haven, Connecticut</p>
+      <h1>Neuroscience medicines, <em>built on AI</em></h1>
+      <p class="lead">BioXcel Therapeutics described itself as a biopharmaceutical company built on artificial intelligence to develop transformative medicines in neuroscience.<sup class="fn"><a href="#fn-1" id="fr-1" aria-label="Source 1">1</a></sup> This page keeps that record. In October 2026 the company sold its neuroscience assets to Teva; it is now BX Liquidation, Inc. and is winding down under Chapter 11.<sup class="fn"><a href="#fn-2" id="fr-2" aria-label="Source 2">2</a>,<a href="#fn-3" id="fr-3" aria-label="Source 3">3</a></sup></p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#status">Where things stand</a>
+        <a class="btn btn-ghost-light" href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001720893&amp;type=&amp;dateb=&amp;owner=include&amp;count=40" target="_blank" rel="noopener">SEC filings</a>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- ============ 02 THE CASE (gravest band): the 8-Ks' own words, in the order they happened ============ -->
-<section id="case" class="case sec-dark sec-grave" aria-labelledby="case-h">
-  <div class="wrap">
-    <div class="sec-head sec-head-c reveal">
-      <span class="eyebrow">The case</span>
-      <h2 id="case-h">What the filings say about the Chapter 11 case</h2>
-      <p>This section is drawn from two Forms 8-K, filed August 28 and September 1, 2026, and quotes them where it uses quotation marks. The company points readers to <a class="inl" href="https://cases.stretto.com/BioXcel" target="_blank" rel="noopener">https://cases.stretto.com/BioXcel</a> for court documents.</p>
-    </div>
-    <dl class="ledger">
-      <div class="entry reveal">
-        <dt><span class="e-n">1</span><span class="e-k">The petition</span><span class="e-d">Aug 27, 2026</span></dt>
-        <dd>
-          <p>BioXcel Therapeutics, Inc., OnkosXcel Therapeutics, LLC and OnkosXcel Employee Holdings, LLC filed in the United States Bankruptcy Court for the District of Delaware, and asked that the cases be jointly administered as &ldquo;In re BioXcel Therapeutics, Inc., et al.&rdquo; They continue to operate their businesses as &ldquo;debtors-in-possession.&rdquo; The company appointed Samir Saleem as Chief Restructuring Officer, who reports to a Strategic Process Committee of the Board that was appointed under the prepetition Credit Agreement.</p>
-          <p class="e-src"><span class="tg tg-f">Filed</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926102570/tm2624233d1_8k.htm" target="_blank" rel="noopener">8-K filed Aug 28, 2026</a></p>
-        </dd>
+    <figure class="record">
+      <div class="rec-head">
+        <p class="rec-k">File closed</p>
+        <p class="rec-date">Oct 26, 2026</p>
+        <p class="rec-what">Sale of the neuroscience assets to Teva completed</p>
       </div>
-      <div class="entry reveal">
-        <dt><span class="e-n">2</span><span class="e-k">The proposed sale</span><span class="e-d">Aug 27, 2026</span></dt>
-        <dd>
-          <p>The debtors entered into a Stalking Horse Asset Purchase Agreement with Teva Pharmaceuticals International GmbH; Teva Pharmaceutical Industries Limited guarantees Teva&rsquo;s milestone obligations. Teva would acquire substantially all of the debtors&rsquo; assets and assume certain specified liabilities for:</p>
-          <ul class="figs">
-            <li><b>$57.5M</b> in upfront cash;</li>
-            <li>plus up to <b>$67.5M</b> of contingent &ldquo;Development Milestone Payments&rdquo; tied to the outcome and timing of the &ldquo;pending sNDA&rdquo; for IGALMI at-home use;</li>
-            <li>and, depending on when that application is approved, up to <b>$20.0M</b> in Commercial Milestone payments, depending on net sales reaching certain thresholds after closing.</li>
-          </ul>
-          <p>Teva&rsquo;s offer would be &ldquo;the minimum, or floor, bid.&rdquo; As filed, the transaction is proposed, subject to higher or otherwise better bids in an auction and to approval of the Court. On Aug 27, 2026 the company also filed a motion seeking authority to sell the assets to Teva under Section 363 of the Bankruptcy Code, &ldquo;subject to higher or otherwise better bids, approval of the proposed bidding procedures, designation of Teva as the stalking horse bidder for the Assets, certain bid protections for the stalking horse bidder,&rdquo; and a hearing on the bidding procedures. The agreement lets a party terminate on specified events, including &ldquo;failure to satisfy specified case milestones,&rdquo; failure to complete the transaction by Oct 30, 2026, and &ldquo;certain Court or case-related events adverse to Teva.&rdquo; The 8-K does not state a bid deadline, an auction date, a hearing date, the case milestones or the amount of the bid protections.</p>
-          <p class="e-src"><span class="tg tg-f">Filed</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926102570/tm2624233d1_8k.htm" target="_blank" rel="noopener">8-K filed Aug 28, 2026</a></p>
-        </dd>
-      </div>
-      <div class="entry reveal">
-        <dt><span class="e-n">3</span><span class="e-k">The debtor-in-possession loan</span><span class="e-d">Aug 31, 2026</span></dt>
-        <dd>
-          <p>The company signed a Super-Priority Senior Secured Priming Debtor-in-Possession Credit Agreement and Guaranty with affiliates of Oaktree Capital Management, L.P. and the Qatar Investment Authority, for up to <b>$77.25M</b>:</p>
-          <ul class="figs">
-            <li>new money term loans of up to <b>$19.0M</b>, in two draws of up to $9.5M each, the first on entry of the interim order and the second on the final order;</li>
-            <li>and roll-up loans of up to <b>$58.25M</b>, which convert a portion of the prepetition loans into obligations under the DIP facility dollar for dollar. The roll-up covers the $1.25M bridge loan from the Fourteenth Amendment plus three times the new money loans actually funded.</li>
-          </ul>
-          <p>The 8-K says the DIP lenders are &ldquo;the same parties (or affiliates thereof) that provided prepetition financing to the Company&rdquo; under the prepetition Credit Agreement, so the roll-up converts those lenders&rsquo; own prepetition loans into DIP obligations. The DIP lenders are secured by &ldquo;first priority priming liens on substantially all assets of the Company and its subsidiaries,&rdquo; including assets that were collateral under the prepetition credit agreement.</p>
-          <p>The loans bear interest at 13.00%. Interest on the new money loans is payable in cash; interest on the roll-up loans is payable in kind, added to their principal. The default rate is 2.0% above the applicable rate. The company must pay an exit fee of 4.0% of the aggregate principal amount of the loans on any repayment or prepayment, and the facility matures Jan 27, 2027 unless repaid earlier. The DIP credit agreement requires, among other things, compliance with an approved 13-week budget, &ldquo;a minimum liquidity amount of $250 thousand&rdquo; and compliance with &ldquo;specified case milestones&rdquo;; the 8-K does not list them. The interim order was entered Aug 31, 2026. The company expects to receive the initial $9.5M draw of new money loans on, and to roll up $29.75M of prepetition obligations as of, Sep 1, 2026; the roll-up is subject to entry of the interim and final orders, as applicable, and the company will seek final approval of the full facility at a final hearing.</p>
-          <p class="e-src"><span class="tg tg-f">Filed</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926104106/tm2624539d1_8k.htm" target="_blank" rel="noopener">8-K filed Sep 1, 2026</a></p>
-        </dd>
-      </div>
-      <div class="entry reveal">
-        <dt><span class="e-n">4</span><span class="e-k">The listing</span><span class="e-d">Aug 31, 2026</span></dt>
-        <dd>
-          <p>Nasdaq notified the company that it had determined to delist the common stock under Listing Rules 5101, 5110(b) and IM 5101-1 because of the Chapter 11 filing. Trading was to be suspended at the opening of business on Sep 8, 2026, with a Form 25-NSE to follow. The company says it does not intend to appeal and expects the stock to trade on the Pink Limited Market, which it calls &ldquo;a significantly more limited market than Nasdaq,&rdquo; one that &ldquo;will likely result in a less liquid market&rdquo; for holders and &ldquo;could further depress the trading price of the Common Stock.&rdquo; It adds that it &ldquo;can provide no assurance&rdquo; that the stock will continue to trade there or that broker-dealers will keep quoting it.</p>
-          <p class="e-src"><span class="tg tg-f">Filed</span> <span class="tg tg-cs">Company statement</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926104106/tm2624539d1_8k.htm" target="_blank" rel="noopener">8-K filed Sep 1, 2026</a></p>
-        </dd>
-      </div>
-    </dl>
-  </div>
-</section>
-
-<!-- ============ 03 COMPANY (white): overview + platform + how it works, merged; the one real photograph ============ -->
-<section id="story" class="story sec-white" aria-labelledby="story-h">
-  <div class="wrap">
-    <div class="sec-head sec-head-c reveal">
-      <span class="eyebrow">The company</span>
-      <h2 id="story-h">What BioXcel Therapeutics makes</h2>
-    </div>
-    <div class="story-grid">
-      <div class="story-copy">
-        <p class="reveal">BioXcel Therapeutics describes itself as &ldquo;a biopharmaceutical company built on artificial intelligence&rdquo; to &ldquo;develop transformative medicines in neuroscience.&rdquo; Its subsidiary OnkosXcel Therapeutics is &ldquo;focused on the development of medicines in immuno-oncology.&rdquo; <span class="tg tg-cs">Company statement</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926036214/btai-20251231x10k.htm" target="_blank" rel="noopener">10-K</a></p>
-        <p class="reveal" style="--d:.06s">The company announced FDA approval of IGALMI on Apr 6, 2022 and its commercial availability in 120 and 180 microgram doses on Jul 6, 2022. <span class="tg tg-cs">Company statement</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926036214/btai-20251231x10k.htm" target="_blank" rel="noopener">10-K</a></p>
-        <p class="reveal" style="--d:.12s">Product revenue, net was $642,000 in 2025 and $388,000 in the first half of 2026. <span class="tg tg-f">Filed</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926036214/btai-20251231x10k.htm" target="_blank" rel="noopener">10-K</a> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926095965/btai-20260630x10q.htm" target="_blank" rel="noopener">10-Q</a></p>
-      </div>
-      <figure class="plate reveal" style="--d:.1s">
-        <div class="plate-img"><img src="img/igalmi-cartons.webp" width="1175" height="418" alt="Two IGALMI cartons side by side: a 120 mcg carton with a green top and a 180 mcg carton with a teal top, each labelled dexmedetomidine sublingual film"></div>
-        <figcaption>IGALMI 120 mcg and 180 mcg cartons, cropped from the company&rsquo;s own product graphic. <span class="tg tg-site">Company site</span></figcaption>
-      </figure>
-    </div>
-    <ol class="numrows">
-      <li class="reveal">
-        <span class="nr-n" aria-hidden="true">01</span>
-        <div><h3>Existing molecules, new indications</h3>
-        <p>&ldquo;Our approach leverages existing approved drugs and/or clinically evaluated product candidates together with big data and proprietary machine learning algorithms to identify new therapeutic indications.&rdquo; The same 10-K says that in the third quarter of 2025 the company &ldquo;reduced our investment in and utilization of our proprietary AI platform until additional funding is available.&rdquo; <span class="tg tg-cs">Company statement</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926036214/btai-20251231x10k.htm" target="_blank" rel="noopener">10-K</a></p></div>
-      </li>
-      <li class="reveal" style="--d:.06s">
-        <span class="nr-n" aria-hidden="true">02</span>
-        <div><h3>A film under the tongue</h3>
-        <p>IGALMI (dexmedetomidine) sublingual film is approved for the acute treatment of agitation associated with schizophrenia or bipolar I or II disorder in adults, and patients may administer it themselves under the supervision of a health care provider. In other indications the same formulation, BXCL501, is investigational. The 10-K says the company is &ldquo;maintaining IGALMI&rsquo;s market presence with minimal commercial resources&rdquo; following its Clinical Reprioritization. <span class="tg tg-cs">Company statement</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926036214/btai-20251231x10k.htm" target="_blank" rel="noopener">10-K</a></p></div>
-      </li>
-      <li class="reveal" style="--d:.12s">
-        <span class="nr-n" aria-hidden="true">03</span>
-        <div><h3>An immuno-oncology asset</h3>
-        <p>BXCL701 is &ldquo;an investigational oral innate immune activator from OnkosXcel Therapeutics as a potential therapy for the treatment of aggressive forms of prostate cancer, pancreatic cancer, and other solid and liquid tumors.&rdquo; The 10-K adds that development of the company&rsquo;s BXCL701 programs &ldquo;continues to be deprioritized,&rdquo; with an exception it describes under immuno-oncology. <span class="tg tg-cs">Company statement</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926036214/btai-20251231x10k.htm" target="_blank" rel="noopener">10-K</a></p></div>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<!-- ============ 04 IGALMI (tint): the approved use and the application at the FDA (traction + markets, merged) ============ -->
-<section id="path" class="path sec-tint" aria-labelledby="path-h">
-  <div class="wrap">
-    <div class="sec-head sec-head-c reveal">
-      <span class="eyebrow">IGALMI</span>
-      <h2 id="path-h">The approved use, and the at-home application at the FDA</h2>
-      <p>Every date below is the company&rsquo;s own, from its filings.</p>
-    </div>
-    <ol class="rail">
-      <li class="reveal"><time datetime="2022-04-06">Apr 6, 2022</time><p>The company announces that the FDA approved IGALMI for the acute treatment of agitation associated with schizophrenia or bipolar I or II disorder in adults.</p><span class="rail-src"><span class="tg tg-cs">Company statement</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926036214/btai-20251231x10k.htm" target="_blank" rel="noopener">10-K</a></span></li>
-      <li class="reveal" style="--d:.05s"><time datetime="2022-07-06">Jul 6, 2022</time><p>The company announces that IGALMI is commercially available in 120 and 180 mcg doses.</p><span class="rail-src"><span class="tg tg-cs">Company statement</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926036214/btai-20251231x10k.htm" target="_blank" rel="noopener">10-K</a></span></li>
-      <li class="reveal" style="--d:.1s"><time datetime="2025-08-27">Aug 27, 2025</time><p>The company announces that the SERENITY At-Home Pivotal Phase 3 trial &ldquo;evaluating the safety of BXCL501&rdquo; &ldquo;met its primary objective.&rdquo; In the 10-K, safety is the primary objective and efficacy measures are exploratory endpoints.</p><span class="rail-src"><span class="tg tg-cs">Company statement</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926036214/btai-20251231x10k.htm" target="_blank" rel="noopener">10-K</a></span></li>
-      <li class="reveal" style="--d:.15s"><time datetime="2026-01-14">Jan 14, 2026</time><p>The sNDA for at-home use of IGALMI is filed with the FDA.</p><span class="rail-src"><span class="tg tg-f">Filed</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926095965/btai-20260630x10q.htm" target="_blank" rel="noopener">10-Q</a></span></li>
-      <li class="reveal" style="--d:.2s"><time datetime="2026-04-01">Apr 1, 2026</time><p>The company announces that the FDA has accepted the application and assigned a PDUFA target action date of Nov 14, 2026.</p><span class="rail-src"><span class="tg tg-cs">Company statement</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926038174/tm2610820d1_8k.htm" target="_blank" rel="noopener">8-K</a></span></li>
-    </ol>
-    <p class="path-note reveal">The Teva stalking-horse agreement ties up to $67.5M of contingent payments to the outcome and timing of this &ldquo;pending sNDA.&rdquo; <span class="tg tg-f">Filed</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926102570/tm2624233d1_8k.htm" target="_blank" rel="noopener">8-K</a></p>
-  </div>
-</section>
-
-<!-- ============ 05 FINANCIALS (white): statements as filed, with what sits inside the net loss; going-concern in the filing's words ============ -->
-<section id="financials" class="fins sec-white" aria-labelledby="fin-h">
-  <div class="wrap">
-    <div class="sec-head sec-head-c reveal">
-      <span class="eyebrow">Financials</span>
-      <h2 id="fin-h">What the statements show</h2>
-      <p>US dollars as filed; the filings print thousands. Columns are labelled by the period they end.</p>
-    </div>
-    <div class="table-scroll reveal">
-      <table class="fin stack">
-        <caption>Statements of operations <span class="tg tg-f">Filed</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926036214/btai-20251231x10k.htm" target="_blank" rel="noopener">10-K</a> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926095965/btai-20260630x10q.htm" target="_blank" rel="noopener">10-Q</a></caption>
-        <thead><tr><th scope="col">Period</th><th scope="col" class="num">Year ended Dec 31, 2025</th><th scope="col" class="num">Year ended Dec 31, 2024</th><th scope="col" class="num">Six months ended Jun 30, 2026</th><th scope="col" class="num">Six months ended Jun 30, 2025</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Product revenue, net</th><td class="num" data-label="Year ended Dec 31, 2025">$642,000</td><td class="num" data-label="Year ended Dec 31, 2024">$2,266,000</td><td class="num" data-label="Six months ended Jun 30, 2026">$388,000</td><td class="num" data-label="Six months ended Jun 30, 2025">$288,000</td></tr>
-          <tr><th scope="row">Total operating expenses</th><td class="num" data-label="Year ended Dec 31, 2025">$51,103,000</td><td class="num" data-label="Year ended Dec 31, 2024">$69,511,000</td><td class="num" data-label="Six months ended Jun 30, 2026">$20,804,000</td><td class="num" data-label="Six months ended Jun 30, 2025">$26,239,000</td></tr>
-          <tr><th scope="row">Loss from operations</th><td class="num" data-label="Year ended Dec 31, 2025">($50,461,000)</td><td class="num" data-label="Year ended Dec 31, 2024">($67,245,000)</td><td class="num" data-label="Six months ended Jun 30, 2026">($20,416,000)</td><td class="num" data-label="Six months ended Jun 30, 2025">($25,951,000)</td></tr>
-          <tr><th scope="row">Interest expense</th><td class="num" data-label="Year ended Dec 31, 2025">$16,984,000</td><td class="num" data-label="Year ended Dec 31, 2024">$15,129,000</td><td class="num" data-label="Six months ended Jun 30, 2026">$8,455,000</td><td class="num" data-label="Six months ended Jun 30, 2025">$8,215,000</td></tr>
-          <tr><th scope="row">Interest income</th><td class="num" data-label="Year ended Dec 31, 2025">($1,066,000)</td><td class="num" data-label="Year ended Dec 31, 2024">($2,602,000)</td><td class="num" data-label="Six months ended Jun 30, 2026">($342,000)</td><td class="num" data-label="Six months ended Jun 30, 2025">($509,000)</td></tr>
-          <tr><th scope="row">Other (income) expense, net</th><td class="num" data-label="Year ended Dec 31, 2025">$3,518,000</td><td class="num" data-label="Year ended Dec 31, 2024">($20,173,000)</td><td class="num" data-label="Six months ended Jun 30, 2026">($1,125,000)</td><td class="num" data-label="Six months ended Jun 30, 2025">($7,216,000)</td></tr>
-          <tr class="focal"><th scope="row"><b>Net loss</b></th><td class="num" data-label="Year ended Dec 31, 2025">($69,897,000)</td><td class="num" data-label="Year ended Dec 31, 2024">($59,599,000)</td><td class="num" data-label="Six months ended Jun 30, 2026">($27,404,000)</td><td class="num" data-label="Six months ended Jun 30, 2025">($26,441,000)</td></tr>
-          <tr><th scope="row">Net cash used in operating activities</th><td class="num" data-label="Year ended Dec 31, 2025">($57,615,000)</td><td class="num" data-label="Year ended Dec 31, 2024">($72,027,000)</td><td class="num" data-label="Six months ended Jun 30, 2026">($17,907,000)</td><td class="num" data-label="Six months ended Jun 30, 2025">($24,618,000)</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="fin-note reveal">Above the interest line, loss from operations fell from $67.2M in 2024 to $50.5M in 2025. Below it, the net loss rose from $59.6M to $69.9M. Interest expense was $17.0M in 2025, and other (income) expense, net moved from income of $20.2M in 2024 to expense of $3.5M. For 2024 the 10-K&rsquo;s cash flow discussion lists a $20.2M change in the fair value of the company&rsquo;s derivative liability as an adjustment between net loss and cash used in operations. <span class="tg tg-f">Filed</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926036214/btai-20251231x10k.htm" target="_blank" rel="noopener">10-K</a></p>
-    <div class="table-scroll reveal">
-      <table class="fin stack">
-        <caption>Balance sheet items <span class="tg tg-f">Filed</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926095965/btai-20260630x10q.htm" target="_blank" rel="noopener">10-Q</a></caption>
-        <thead><tr><th scope="col">Item</th><th scope="col" class="num">Jun 30, 2026</th><th scope="col" class="num">Dec 31, 2025</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Cash and cash equivalents</th><td class="num" data-label="Jun 30, 2026">$12,841,000</td><td class="num" data-label="Dec 31, 2025">$28,415,000</td></tr>
-          <tr><th scope="row">Total debt liability (Credit Agreement plus interest paid in kind)</th><td class="num" data-label="Jun 30, 2026">$107,152,000</td><td class="num" data-label="Dec 31, 2025">$112,156,000</td></tr>
-          <tr><th scope="row">Total debt, net of discounts and issuance costs</th><td class="num" data-label="Jun 30, 2026">$104,451,000</td><td class="num" data-label="Dec 31, 2025">$109,594,000</td></tr>
-          <tr><th scope="row">Of which classified as current</th><td class="num" data-label="Jun 30, 2026">$104,451,000</td><td class="num" data-label="Dec 31, 2025">$24,931,000</td></tr>
-          <tr><th scope="row">Total stockholders&rsquo; deficit</th><td class="num" data-label="Jun 30, 2026">($115,460,000)</td><td class="num" data-label="Dec 31, 2025">($95,463,000)</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="fin-note reveal">At June 30, 2026 all of the company&rsquo;s debt was classified as current. The 10-Q gives the loans&rsquo; maturity as Apr 19, 2027 and says that, as of June 30, 2026, the company &ldquo;was in compliance with all financial and restrictive covenants under the Credit Agreement.&rdquo; <span class="tg tg-f">Filed</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926095965/btai-20260630x10q.htm" target="_blank" rel="noopener">10-Q</a></p>
-    <blockquote class="gc reveal">
-      <h3>The going-concern assessment, in the filings&rsquo; words</h3>
-      <p>Among the factors the 10-Q lists are the company&rsquo;s &ldquo;history of significant losses,&rdquo; &ldquo;negative cash flows from operations,&rdquo; &ldquo;current debt obligations,&rdquo; &ldquo;potential near-term increased covenant-driven amortization payments under its Credit Agreement,&rdquo; &ldquo;limited liquidity resources currently on hand&rdquo; and its &ldquo;dependence on its ability to obtain additional financing to fund its operations after the current resources are exhausted&rdquo;. It reports &ldquo;substantial doubt about the Company&rsquo;s ability to continue as a going concern for a period of at least 12 months from the issuance date of the financial statements included in this Quarterly Report.&rdquo; It adds that, although it &ldquo;has developed and implemented certain plans, they will not mitigate the entity&rsquo;s ability to continue as a going concern within one year after the date that the financial statements are issued.&rdquo;</p>
-      <p>The 10-Q also says: &ldquo;As of June 30, 2026, we did not have sufficient cash and cash equivalents to fund operations and liquidity requirements through the end of August 2026.&rdquo; It adds that if the company does not complete a strategic transaction or receive sufficient financing, it &ldquo;expects it will likely file for protection under the U.S. Bankruptcy Code.&rdquo;</p>
-      <p>The same assessment appears earlier. The Form 10-Q for September 30, 2025 (filed Nov 12, 2025) and the Form 10-Q for March 31, 2026 (filed May 15, 2026) each report management&rsquo;s assessment of substantial doubt, and the audit report in the Form 10-K says the company &ldquo;has stated that substantial doubt exists about the Company&rsquo;s ability to continue as a going concern.&rdquo; According to the 10-K, the Ninth Amendment (entered Mar 27, 2026) included a waiver of the going-concern qualification for the audited financial statements for the year ended December 31, 2025.</p>
-      <p class="gc-src"><span class="tg tg-f">Filed</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926095965/btai-20260630x10q.htm" target="_blank" rel="noopener">10-Q filed Aug 13, 2026</a> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926036214/btai-20251231x10k.htm" target="_blank" rel="noopener">10-K filed Mar 27, 2026</a> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926061769/btai-20260331x10q.htm" target="_blank" rel="noopener">10-Q filed May 15, 2026</a> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465925109880/btai-20250930x10q.htm" target="_blank" rel="noopener">10-Q filed Nov 12, 2025</a></p>
-    </blockquote>
-  </div>
-</section>
-
-<!-- ============ 06 AMENDMENTS (dark): THE SIGNATURE. The covenant staircase and the deadline bars, to a calendar scale ============ -->
-<section id="amendments" class="amend sec-dark" aria-labelledby="am-h">
-  <div class="wrap">
-    <div class="sec-head sec-head-c reveal">
-      <span class="eyebrow">The amendments</span>
-      <h2 id="am-h">Five amendments, two numbers</h2>
-      <p>Between Jul 3, 2026 and Aug 24, 2026 the company and its lenders signed the Tenth through Fourteenth Amendments to the Credit Agreement and Guaranty dated April 19, 2022. Each 8-K reports the date by which the company had to sign definitive agreements for &ldquo;one or more transactions acceptable to Lenders&rdquo; that would repay all obligations under the Credit Agreement or be an alternative capital solutions transaction on terms the lenders accept. Four of the five also report a lower minimum cash liquidity the company had to hold; the Thirteenth Amendment states no change.</p>
-    </div>
-    <figure class="stairfig reveal">
-      <svg class="stair" viewBox="0 0 1100 556" role="img" aria-labelledby="st-t st-d" focusable="false"><title id="st-t">The Credit Agreement minimum cash liquidity and the deal deadline, by amendment</title><desc id="st-d">A stepped line on a calendar scale from July 1 to September 2, 2026. The minimum cash liquidity falls from $12.5 million to $7.5 million on July 3, $6.25 million on July 31, $3.0 million on August 10 and $250,000 on August 24. Below it, one bar per amendment runs from the day it was signed to the deadline it set for a transaction acceptable to the lenders: July 31, August 10, August 21, August 28 and August 31. A dashed line marks the Chapter 11 petitions on August 27. The table below gives the same figures.</desc><defs><linearGradient id="stfill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" class="stop-a"/><stop offset="1" class="stop-b"/></linearGradient></defs><text class="ch-h" x="100" y="34">MINIMUM CASH LIQUIDITY THE CREDIT AGREEMENT REQUIRED, US DOLLARS</text><line class="ch-grid" x1="100" y1="300" x2="1000" y2="300"/><text class="ch-yl" x="88" y="304" text-anchor="end">$0</text><line class="ch-grid" x1="100" y1="217.9" x2="1000" y2="217.9"/><text class="ch-yl" x="88" y="221.9" text-anchor="end">$5M</text><line class="ch-grid" x1="100" y1="135.7" x2="1000" y2="135.7"/><text class="ch-yl" x="88" y="139.7" text-anchor="end">$10M</text><path class="ch-area" d="M100 94.6 L128.6 94.6 L128.6 176.8 L528.6 176.8 L528.6 197.3 L671.4 197.3 L671.4 250.7 L871.4 250.7 L871.4 295.9 L1000 295.9 L1000 300 L100 300 Z"/><path class="ch-line motif-line" pathLength="1" d="M100 94.6 L128.6 94.6 L128.6 176.8 L528.6 176.8 L528.6 197.3 L671.4 197.3 L671.4 250.7 L871.4 250.7 L871.4 295.9 L1000 295.9"/><circle class="ch-dot motif-dot" style="--i:0" cx="128.6" cy="176.8" r="4.5"/><circle class="ch-dot motif-dot" style="--i:1" cx="528.6" cy="197.3" r="4.5"/><circle class="ch-dot motif-dot" style="--i:2" cx="671.4" cy="250.7" r="4.5"/><circle class="ch-dot motif-dot" style="--i:3" cx="871.4" cy="295.9" r="4.5"/><text class="ch-name" x="108" y="67.6">BEFORE JUL 3</text><text class="ch-val" x="108" y="85.6">$12.5M</text><text class="ch-name" x="136.6" y="149.8">TENTH, ENTERED JUL 3</text><text class="ch-val" x="136.6" y="167.8">$7.5M</text><text class="ch-name" x="536.6" y="170.3">ELEVENTH, JUL 31</text><text class="ch-val" x="536.6" y="188.3">$6.25M</text><text class="ch-name" x="679.4" y="223.7">TWELFTH, AUG 10</text><text class="ch-val" x="679.4" y="241.7">$3.0M</text><text class="ch-name" x="924.3" y="268.9">FOURTEENTH, AUG 24</text><text class="ch-val" x="924.3" y="286.9">$250,000</text><line class="ch-tick" x1="128.6" y1="300" x2="128.6" y2="307"/><text class="ch-tl" x="128.6" y="322" text-anchor="middle">JUL 3</text><line class="ch-tick" x1="528.6" y1="300" x2="528.6" y2="307"/><text class="ch-tl" x="528.6" y="322" text-anchor="middle">JUL 31</text><line class="ch-tick" x1="671.4" y1="300" x2="671.4" y2="307"/><text class="ch-tl" x="671.4" y="322" text-anchor="middle">AUG 10</text><line class="ch-tick" x1="871.4" y1="300" x2="871.4" y2="307"/><text class="ch-tl" x="871.4" y="322" text-anchor="middle">AUG 24</text><line class="ch-tick" x1="971.4" y1="300" x2="971.4" y2="307"/><text class="ch-tl" x="971.4" y="322" text-anchor="middle">AUG 31</text><text class="ch-h" x="100" y="364">DEADLINE TO SIGN A TRANSACTION ACCEPTABLE TO THE LENDERS, AS EACH AMENDMENT SET IT</text><text class="ch-rl" x="88" y="396" text-anchor="end">TENTH</text><line class="ch-grid" x1="100" y1="392" x2="1000" y2="392"/><rect class="ch-bar" x="128.6" y="386" width="400" height="12" rx="2"/><text class="ch-rl" x="88" y="426" text-anchor="end">ELEVENTH</text><line class="ch-grid" x1="100" y1="422" x2="1000" y2="422"/><rect class="ch-bar" x="528.6" y="416" width="142.9" height="12" rx="2"/><text class="ch-rl" x="88" y="456" text-anchor="end">TWELFTH</text><line class="ch-grid" x1="100" y1="452" x2="1000" y2="452"/><rect class="ch-bar" x="671.4" y="446" width="157.1" height="12" rx="2"/><text class="ch-rl" x="88" y="486" text-anchor="end">THIRTEENTH</text><line class="ch-grid" x1="100" y1="482" x2="1000" y2="482"/><rect class="ch-bar" x="828.6" y="476" width="100" height="12" rx="2"/><text class="ch-rl" x="88" y="516" text-anchor="end">FOURTEENTH</text><line class="ch-grid" x1="100" y1="512" x2="1000" y2="512"/><rect class="ch-bar" x="871.4" y="506" width="100" height="12" rx="2"/><line class="ch-pet motif-pet" x1="914.3" y1="52" x2="914.3" y2="544"/>
-<text class="ch-dl" x="538.6" y="396">Jul 31, 2026</text>
-<text class="ch-dl" x="681.4" y="426">Aug 10, 2026</text>
-<text class="ch-dl" x="838.6" y="456">Aug 21, 2026</text>
-<text class="ch-dl" x="938.6" y="486">Aug 28, 2026</text>
-<text class="ch-dl" x="981.4" y="516">Aug 31, 2026</text><text class="ch-petl" x="906.3" y="64" text-anchor="end">CHAPTER 11 PETITIONS, AUG 27</text></svg>
-      <figcaption><span class="chart-only">Drawn from the five Forms 8-K in the table below; the horizontal scale is proportional to calendar days. </span>The minimum is a covenant, a floor on the company&rsquo;s cash, not a cash balance: the 10-Q reports $12.8M of cash at Jun 30, 2026. <span class="tg tg-f">Filed</span> <span class="tg tg-cm">Computed</span></figcaption>
+      <svg id="hero-motif" class="perf-line" width="100%" height="18" aria-hidden="true" focusable="false"><line class="motif-feed" x1="0" y1="9" x2="100%" y2="9"/></svg>
+      <dl class="rec-rows">
+        <div><dt>Filed</dt><dd>Chapter 11, Aug 27, 2026</dd></div>
+        <div><dt>Renamed</dt><dd>BX Liquidation, Inc., Nov 13, 2026</dd></div>
+        <div><dt>Quoted</dt><dd>OTC Pink, BTAIQ</dd></div>
+      </dl>
+      <figcaption>Status record drawn for this page from the company's filings</figcaption>
+      <button class="motif-toggle" type="button" data-motif-toggle aria-pressed="false">Pause animation</button>
     </figure>
-    <div class="table-scroll reveal">
-      <table class="fin stack amtable">
-        <caption>The Tenth through Fourteenth Amendments, as the 8-Ks report them <span class="tg tg-f">Filed</span></caption>
-        <thead><tr><th scope="col">Amendment</th><th scope="col">Entered</th><th scope="col">Minimum cash liquidity (bar: share of the original $12.5M, computed)</th><th scope="col">Deal deadline</th><th scope="col">Source</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Tenth</th><td data-label="Entered">Jul 3, 2026</td><td class="mc" data-label="Minimum cash liquidity"><span class="mc-v">$7.5M</span> <span class="mc-was">was $12.5M</span><span class="mc-bar" style="--w:60%" aria-hidden="true"></span></td><td data-label="Deal deadline">Jul 31, 2026</td><td class="srcc" data-label="Source"><a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926080501/tm2619779d1_8k.htm" target="_blank" rel="noopener">8-K filed Jul 6, 2026</a></td></tr>
-          <tr><th scope="row">Eleventh</th><td data-label="Entered">Jul 31, 2026</td><td class="mc" data-label="Minimum cash liquidity"><span class="mc-v">$6.25M</span> <span class="mc-was">was $7.5M</span><span class="mc-bar" style="--w:50%" aria-hidden="true"></span></td><td data-label="Deal deadline">Aug 10, 2026 <span class="mc-was">was Jul 31, 2026</span></td><td class="srcc" data-label="Source"><a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926089436/tm2622012d1_8k.htm" target="_blank" rel="noopener">8-K filed Aug 3, 2026</a></td></tr>
-          <tr><th scope="row">Twelfth</th><td data-label="Entered">Aug 10, 2026</td><td class="mc" data-label="Minimum cash liquidity"><span class="mc-v">$3.0M</span> <span class="mc-was">was $6.25M</span><span class="mc-bar" style="--w:24%" aria-hidden="true"></span></td><td data-label="Deal deadline">Aug 21, 2026 <span class="mc-was">was Aug 10, 2026</span></td><td class="srcc" data-label="Source"><a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926093710/tm2622818d1_8k.htm" target="_blank" rel="noopener">8-K filed Aug 11, 2026</a></td></tr>
-          <tr><th scope="row">Thirteenth</th><td data-label="Entered">Aug 21, 2026</td><td class="mc" data-label="Minimum cash liquidity"><span class="mc-was">no change stated in the 8-K</span></td><td data-label="Deal deadline">Aug 28, 2026 <span class="mc-was">was Aug 21, 2026</span></td><td class="srcc" data-label="Source"><a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926099900/tm2623861d1_8k.htm" target="_blank" rel="noopener">8-K filed Aug 24, 2026</a></td></tr>
-          <tr><th scope="row">Fourteenth</th><td data-label="Entered">Aug 24, 2026</td><td class="mc" data-label="Minimum cash liquidity"><span class="mc-v">$250,000</span> <span class="mc-was">was $3.0M</span><span class="mc-bar" style="--w:2%" aria-hidden="true"></span></td><td data-label="Deal deadline">Aug 31, 2026 <span class="mc-was">was Aug 28, 2026</span></td><td class="srcc" data-label="Source"><a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926100532/tm2623945d1_8k.htm" target="_blank" rel="noopener">8-K filed Aug 25, 2026</a></td></tr>
-        </tbody>
-      </table>
+  </div>
+</section>
+
+<section id="igalmi" class="sec-white igalmi">
+  <figure class="plate">
+    <img src="img/igalmi-cartons.webp" width="1175" height="418" alt="Two cartons of IGALMI (dexmedetomidine) sublingual film, 120 mcg and 180 mcg" loading="lazy">
+    <figcaption>From the company's website, October 2026</figcaption>
+  </figure>
+  <div class="wrap ragged igalmi-text">
+    <div>
+      <p class="eyebrow reveal"><span class="folio">01</span>The approved medicine</p>
+      <h2 class="reveal" style="--d:1">IGALMI&reg;, a film taken under the tongue</h2>
     </div>
-    <div class="also reveal">
-      <h3>Also in these amendments and the 10-Q</h3>
-      <ul>
-        <li>The Tenth Amendment let the company pay accrued interest through June 30, 2026 in kind, and deferred the payment of principal originally due June 30 to July 31, when it was obligated to pay $9,016,914.47, which the 8-K describes as &ldquo;the principal and interest that were due and payable on June 30, 2026&rdquo; (plus accrued interest and fees on that amount). The Eleventh Amendment deferred that payment to Aug 31, 2026. <span class="tg tg-f">Filed</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926080501/tm2619779d1_8k.htm" target="_blank" rel="noopener">8-K</a> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926089436/tm2622012d1_8k.htm" target="_blank" rel="noopener">8-K</a></li>
-        <li>The Tenth Amendment also required a strategic process committee with &ldquo;the full and exclusive authority&rdquo; to evaluate any sale, restructuring, bankruptcy or insolvency filing, made up solely of David Mack or another independent director acceptable to the lenders; a weekly meeting with the lenders and the company&rsquo;s financial advisors; and a 13-week cash flow budget and financial report on a bi-weekly basis. The company paid the lenders a fee of 1.00% of the loans outstanding, paid in kind, and agreed to permit transfers or assignments of the lenders&rsquo; loans to any third party. <span class="tg tg-f">Filed</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926080501/tm2619779d1_8k.htm" target="_blank" rel="noopener">8-K</a></li>
-        <li>The Fourteenth Amendment added $1,250,000 of loans with an upfront fee of $250,000, &ldquo;20% of the aggregate principal amount,&rdquo; and amended covenants &ldquo;to remove flexibility&rdquo; on out-licensing of intellectual property and sales of assets. <span class="tg tg-f">Filed</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926100532/tm2623945d1_8k.htm" target="_blank" rel="noopener">8-K</a></li>
-        <li>Earlier, under the Ninth Amendment (entered Mar 27, 2026), the company granted the lenders warrants to purchase up to 1,353,729 shares of common stock at $0.01 a share on Apr 15, 2026. The 10-Q says the company issued 671 and 671 shares of common stock on April 30 and May 2, 2026 &ldquo;in connection with the cashless exercise of the 1,354 warrants&rdquo; (the 10-Q prints share counts in thousands). According to the 10-K, the Ninth Amendment also cut the minimum liquidity covenant from $15.0M to $12.5M, the starting figure above, and included a waiver of the going-concern qualification for the 2025 audited financial statements. <span class="tg tg-f">Filed</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926044952/tm2612008d1_8k.htm" target="_blank" rel="noopener">8-K</a> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926095965/btai-20260630x10q.htm" target="_blank" rel="noopener">10-Q</a> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926036214/btai-20251231x10k.htm" target="_blank" rel="noopener">10-K</a></li>
-        <li>At June 30, 2026 the term loans bore a fixed 13.0% rate, a blended effective rate of about 16.6%, and were due to mature Apr 19, 2027. <span class="tg tg-f">Filed</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926095965/btai-20260630x10q.htm" target="_blank" rel="noopener">10-Q</a></li>
-        <li>The 10-Q also discloses that the company became aware in February 2024 that the SEC had initiated a formal investigation involving the company and certain of its directors and officers, and says it is cooperating fully. It also reports a securities class action settlement with a cash payment of $9.75M funded by the company&rsquo;s insurance carriers, which the court preliminarily approved on March 2, 2026, and describes stockholder derivative complaints. <span class="tg tg-f">Filed</span> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926095965/btai-20260630x10q.htm" target="_blank" rel="noopener">10-Q</a></li>
-      </ul>
+    <div>
+      <p class="reveal" style="--d:2">The FDA approved IGALMI&reg; (dexmedetomidine) sublingual film on April 6, 2022 for the acute treatment of agitation associated with schizophrenia or bipolar I or II disorder in adults. Patients take it themselves, under the supervision of a health care provider.<sup class="fn"><a href="#fn-1" aria-label="Source 1">1</a></sup></p>
+      <dl class="spec reveal" style="--d:3">
+        <div><dt>Approved</dt><dd>Apr 6, 2022</dd></div>
+        <div><dt>Launched</dt><dd>Jul 6, 2022</dd></div>
+        <div><dt>Doses</dt><dd>120 and 180 mcg</dd></div>
+      </dl>
     </div>
   </div>
 </section>
 
-<!-- ============ 07 FILINGS (tint): exactly the filings this page cites ============ -->
-<section id="filings" class="filings sec-tint" aria-labelledby="fl-h">
+<section id="at-home" class="sec-tint at-home">
   <div class="wrap">
-    <div class="sec-head sec-head-c reveal">
-      <span class="eyebrow">Filings</span>
-      <h2 id="fl-h">The 13 filings this page cites</h2>
-      <p>Newest first. Other filings, including the proxy statement and the earlier 8-Ks, are on <a class="inl" href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001720893&amp;type=&amp;dateb=&amp;owner=include&amp;count=40" target="_blank" rel="noopener">EDGAR</a>. The newest filing there on October 19, 2026 is the September 1, 2026 <span class="nw">8-K</span>.</p>
+    <div class="ragged">
+      <div>
+        <p class="eyebrow reveal"><span class="folio">02</span>The at-home program</p>
+        <h2 class="reveal" style="--d:1">Taking IGALMI&reg; home</h2>
+      </div>
+      <p class="reveal" style="--d:2">The next step was a label for use at home. The SERENITY At-Home Pivotal Phase 3 trial evaluated the safety of BXCL501 in that setting, randomized 246 patients and met its primary objective; its data formed the basis of a supplemental application to the FDA.<sup class="fn"><a href="#fn-1" aria-label="Source 1">1</a></sup></p>
     </div>
-    <div class="table-scroll reveal">
-      <table class="fin stack filtable">
-        <caption>Filings cited on this page, from the SEC&rsquo;s EDGAR system</caption>
-        <thead><tr><th scope="col">Filed</th><th scope="col">Form</th><th scope="col">What it is</th><th scope="col">Open</th></tr></thead>
-        <tbody>
-          <tr><td class="d" data-label="Filed"><time datetime="2026-09-01">Sep 1, 2026</time></td><td class="f" data-label="Form">8-K</td><td data-label="What it is">Debtor-in-possession credit agreement signed; Nasdaq delisting determination (Items 2.03, 3.01)</td><td class="srcc" data-label="Open"><a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926104106/tm2624539d1_8k.htm" target="_blank" rel="noopener">Document</a> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926104106/0001104659-26-104106-index.htm" target="_blank" rel="noopener">Index</a></td></tr>
-          <tr><td class="d" data-label="Filed"><time datetime="2026-08-28">Aug 28, 2026</time></td><td class="f" data-label="Form">8-K</td><td data-label="What it is">Chapter 11 petitions and the Stalking Horse APA with Teva (Items 1.01, 1.03)</td><td class="srcc" data-label="Open"><a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926102570/tm2624233d1_8k.htm" target="_blank" rel="noopener">Document</a> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926102570/0001104659-26-102570-index.htm" target="_blank" rel="noopener">Index</a></td></tr>
-          <tr><td class="d" data-label="Filed"><time datetime="2026-08-25">Aug 25, 2026</time></td><td class="f" data-label="Form">8-K</td><td data-label="What it is">Fourteenth Amendment to the Credit Agreement (Items 1.01, 9.01)</td><td class="srcc" data-label="Open"><a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926100532/tm2623945d1_8k.htm" target="_blank" rel="noopener">Document</a> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926100532/0001104659-26-100532-index.htm" target="_blank" rel="noopener">Index</a></td></tr>
-          <tr><td class="d" data-label="Filed"><time datetime="2026-08-24">Aug 24, 2026</time></td><td class="f" data-label="Form">8-K</td><td data-label="What it is">Thirteenth Amendment to the Credit Agreement (Items 1.01, 9.01)</td><td class="srcc" data-label="Open"><a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926099900/tm2623861d1_8k.htm" target="_blank" rel="noopener">Document</a> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926099900/0001104659-26-099900-index.htm" target="_blank" rel="noopener">Index</a></td></tr>
-          <tr><td class="d" data-label="Filed"><time datetime="2026-08-13">Aug 13, 2026</time></td><td class="f" data-label="Form">10-Q</td><td data-label="What it is">Quarterly report for the quarter ended June 30, 2026</td><td class="srcc" data-label="Open"><a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926095965/btai-20260630x10q.htm" target="_blank" rel="noopener">Document</a> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926095965/0001104659-26-095965-index.htm" target="_blank" rel="noopener">Index</a></td></tr>
-          <tr><td class="d" data-label="Filed"><time datetime="2026-08-11">Aug 11, 2026</time></td><td class="f" data-label="Form">8-K</td><td data-label="What it is">Twelfth Amendment to the Credit Agreement and First Amendment to Security Agreement (Items 1.01, 9.01)</td><td class="srcc" data-label="Open"><a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926093710/tm2622818d1_8k.htm" target="_blank" rel="noopener">Document</a> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926093710/0001104659-26-093710-index.htm" target="_blank" rel="noopener">Index</a></td></tr>
-          <tr><td class="d" data-label="Filed"><time datetime="2026-08-03">Aug 3, 2026</time></td><td class="f" data-label="Form">8-K</td><td data-label="What it is">Eleventh Amendment to the Credit Agreement (Items 1.01, 9.01)</td><td class="srcc" data-label="Open"><a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926089436/tm2622012d1_8k.htm" target="_blank" rel="noopener">Document</a> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926089436/0001104659-26-089436-index.htm" target="_blank" rel="noopener">Index</a></td></tr>
-          <tr><td class="d" data-label="Filed"><time datetime="2026-07-06">Jul 6, 2026</time></td><td class="f" data-label="Form">8-K</td><td data-label="What it is">Tenth Amendment to the Credit Agreement (Items 1.01, 9.01)</td><td class="srcc" data-label="Open"><a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926080501/tm2619779d1_8k.htm" target="_blank" rel="noopener">Document</a> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926080501/0001104659-26-080501-index.htm" target="_blank" rel="noopener">Index</a></td></tr>
-          <tr><td class="d" data-label="Filed"><time datetime="2026-05-15">May 15, 2026</time></td><td class="f" data-label="Form">10-Q</td><td data-label="What it is">Quarterly report for the quarter ended March 31, 2026</td><td class="srcc" data-label="Open"><a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926061769/btai-20260331x10q.htm" target="_blank" rel="noopener">Document</a> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926061769/0001104659-26-061769-index.htm" target="_blank" rel="noopener">Index</a></td></tr>
-          <tr><td class="d" data-label="Filed"><time datetime="2026-04-17">Apr 17, 2026</time></td><td class="f" data-label="Form">8-K</td><td data-label="What it is">Ninth Amendment: warrants issued to the lenders (Items 3.02, 9.01)</td><td class="srcc" data-label="Open"><a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926044952/tm2612008d1_8k.htm" target="_blank" rel="noopener">Document</a> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926044952/0001104659-26-044952-index.htm" target="_blank" rel="noopener">Index</a></td></tr>
-          <tr><td class="d" data-label="Filed"><time datetime="2026-04-01">Apr 1, 2026</time></td><td class="f" data-label="Form">8-K</td><td data-label="What it is">FDA accepts the IGALMI at-home sNDA; PDUFA date set (Item 8.01)</td><td class="srcc" data-label="Open"><a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926038174/tm2610820d1_8k.htm" target="_blank" rel="noopener">Document</a> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926038174/0001104659-26-038174-index.htm" target="_blank" rel="noopener">Index</a></td></tr>
-          <tr><td class="d" data-label="Filed"><time datetime="2026-03-27">Mar 27, 2026</time></td><td class="f" data-label="Form">10-K</td><td data-label="What it is">Annual report for the year ended December 31, 2025</td><td class="srcc" data-label="Open"><a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926036214/btai-20251231x10k.htm" target="_blank" rel="noopener">Document</a> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926036214/0001104659-26-036214-index.htm" target="_blank" rel="noopener">Index</a></td></tr>
-          <tr><td class="d" data-label="Filed"><time datetime="2025-11-12">Nov 12, 2025</time></td><td class="f" data-label="Form">10-Q</td><td data-label="What it is">Quarterly report for the quarter ended September 30, 2025</td><td class="srcc" data-label="Open"><a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465925109880/btai-20250930x10q.htm" target="_blank" rel="noopener">Document</a> <a class="src" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465925109880/0001104659-25-109880-index.htm" target="_blank" rel="noopener">Index</a></td></tr>
-        </tbody>
-      </table>
+    <div class="tl reveal" style="--d:3" data-viz>
+      <svg class="tl-rail" width="100%" height="26" aria-hidden="true" focusable="false">
+        <line class="rail" x1="12.5%" y1="13" x2="87.5%" y2="13"/>
+        <line class="rail-done motif-rail" x1="12.5%" y1="13" x2="62.5%" y2="13"/>
+        <circle class="node" cx="12.5%" cy="13" r="7"/>
+        <circle class="node" cx="37.5%" cy="13" r="7"/>
+        <circle class="node" cx="62.5%" cy="13" r="7"/>
+        <circle class="node handed" cx="87.5%" cy="13" r="7"/>
+      </svg>
+      <ol class="tl-list">
+        <li><p class="tl-d">Aug 27, 2025 <span>announced</span></p><p class="tl-t">SERENITY At-Home met its primary objective</p><p class="tl-n">Pivotal Phase 3 safety trial in the at-home setting<sup class="fn"><a href="#fn-1" aria-label="Source 1">1</a></sup></p></li>
+        <li><p class="tl-d">Jan 14, 2026</p><p class="tl-t">Supplemental NDA submitted</p><p class="tl-n">For a label expansion of IGALMI&reg; into the at-home setting<sup class="fn"><a href="#fn-1" aria-label="Source 1">1</a></sup></p></li>
+        <li><p class="tl-d">Apr 1, 2026 <span>announced</span></p><p class="tl-t">FDA accepted the application</p><p class="tl-n">PDUFA target action date: Nov 14, 2026<sup class="fn"><a href="#fn-4" id="fr-4" aria-label="Source 4">4</a></sup></p></li>
+        <li><p class="tl-d">Oct 26, 2026</p><p class="tl-t">Application transferred to Teva</p><p class="tl-n">Part of the sale; this page records no FDA action on it<sup class="fn"><a href="#fn-2" aria-label="Source 2">2</a></sup></p></li>
+      </ol>
     </div>
   </div>
 </section>
 
-<!-- ============ 08 CONTACT IR (white): contact + investor alerts, merged ============ -->
-<section id="contact" class="contact sec-white" aria-labelledby="ct-h">
+<section id="sale" class="statement sale">
   <div class="wrap">
-    <div class="sec-head sec-head-c reveal">
-      <span class="eyebrow">Contact IR</span>
-      <h2 id="ct-h">Where the official record lives</h2>
-      <p>This page is an independent concept. Questions about the company, and the sale and court process, belong with the sources below.</p>
+    <div class="ragged">
+      <div>
+        <p class="eyebrow reveal"><span class="folio">03</span>October 26, 2026</p>
+        <h2 class="reveal" style="--d:1">One company, torn along the perforation</h2>
+      </div>
+      <p class="reveal" style="--d:2">After the Chapter 11 filing, the court approved the sale of substantially all of the company's assets to Teva on October 21, 2026, and the sale closed on October 26. The neuroscience assets went; the oncology candidates stayed.<sup class="fn"><a href="#fn-2" aria-label="Source 2">2</a></sup></p>
     </div>
-    <div class="contact-grid">
-      <div class="contact-col reveal">
-        <h3>Official investor relations</h3>
-        <p>The company&rsquo;s own investor site carries its news and offers email alerts. This concept page has no sign-up form.</p>
-        <a class="btn btn-primary" href="https://ir.bioxceltherapeutics.com/" target="_blank" rel="noopener">ir.bioxceltherapeutics.com <span class="arw" aria-hidden="true">&nearr;</span></a>
+    <div class="perf reveal" style="--d:3" data-viz>
+      <div class="sheet sold">
+        <div class="sh-fig">
+          <p class="sh-k">To Teva</p>
+          <p class="sh-big">$57.5M</p>
+          <p class="sh-sub">upfront cash at closing, with the $5.75M deposit credited against it</p>
+        </div>
+        <ul class="sh-list">
+          <li>IGALMI&reg; (dexmedetomidine) and BXCL501</li>
+          <li>Related intellectual property</li>
+          <li>Related regulatory filings and approvals, including the pending at-home sNDA</li>
+        </ul>
       </div>
-      <div class="contact-col reveal" style="--d:.06s">
-        <h3>The court case</h3>
-        <p>The 8-K names a website run by Stretto, the claims and noticing agent, for court documents. The company says its content is not part of the 8-K.</p>
-        <a class="btn btn-ghost" href="https://cases.stretto.com/BioXcel" target="_blank" rel="noopener">cases.stretto.com <span class="arw" aria-hidden="true">&nearr;</span></a>
-      </div>
-      <div class="contact-col reveal" style="--d:.12s">
-        <h3>SEC filings</h3>
-        <p>Every filing, as the company filed it, including anything after the September 1, 2026 8-K.</p>
-        <a class="btn btn-ghost" href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001720893&amp;type=&amp;dateb=&amp;owner=include&amp;count=40" target="_blank" rel="noopener">EDGAR, CIK 0001720893 <span class="arw" aria-hidden="true">&nearr;</span></a>
+      <svg class="tear motif-tear" width="22" height="100%" aria-hidden="true" focusable="false"><line class="tear-v" x1="11" y1="10" x2="11" y2="100%"/><line class="tear-h" x1="10" y1="11" x2="100%" y2="11"/></svg>
+      <div class="sheet kept">
+        <p class="sh-k">Retained by the company</p>
+        <ul class="sh-list">
+          <li><strong>BXCL701</strong>, an investigational oral innate immune activator<sup class="fn"><a href="#fn-1" aria-label="Source 1">1</a></sup></li>
+          <li><strong>BXCL702</strong></li>
+        </ul>
       </div>
     </div>
+    <div class="terms reveal" style="--d:4">
+      <p>Further payments are contingent: up to $67.5 million on FDA approval of at-home use, decreasing with the timing of approval; if approval has not come by February 28, 2027, up to $20.0 million in commercial milestones, $10.0 million each at $250 million and $500 million of annual at-home net sales by December 31, 2035.<sup class="fn"><a href="#fn-2" aria-label="Source 2">2</a></sup></p>
+      <p>The proceeds repaid the debtor-in-possession financing, with amounts retained to fund the wind-down.<sup class="fn"><a href="#fn-2" aria-label="Source 2">2</a></sup></p>
+    </div>
+  </div>
+</section>
+
+<section id="record" class="sec-white record-band">
+  <div class="wrap">
+    <div class="ragged">
+      <div>
+        <p class="eyebrow reveal"><span class="folio">04</span>Archive</p>
+        <h2 class="reveal" style="--d:1">As the company presented itself</h2>
+      </div>
+      <p class="reveal" style="--d:2">BioXcel identified its pipeline compounds by applying its own AI capabilities alongside BioXcel LLC's EvolverAI engine for drug re-innovation, in neuroscience and, through its subsidiary OnkosXcel Therapeutics, in immuno-oncology.<sup class="fn"><a href="#fn-1" aria-label="Source 1">1</a></sup> The homepage below was captured in October 2026; on November 30, 2026 the site showed only an unavailable notice.<sup class="fn"><a href="#fn-5" id="fr-5" aria-label="Source 5">5</a></sup></p>
+    </div>
+    <figure class="capture reveal" style="--d:3">
+      <img src="img/site-capture.jpg" width="1280" height="600" alt="Archived screenshot of the bioxceltherapeutics.com homepage, with the BioXcel Therapeutics logo, navigation and a banner reading AI-based Drug Re-innovation" loading="lazy">
+      <figcaption>bioxceltherapeutics.com, captured October 2026</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="status" class="sec-dark status">
+  <div class="wrap status-grid">
+    <div class="status-copy">
+      <p class="eyebrow reveal"><span class="folio">05</span>Status</p>
+      <h2 class="reveal" style="--d:1">Where the record stands</h2>
+      <p class="reveal" style="--d:2">The company is winding down its affairs and pursuing approval of a proposed chapter 11 plan of liquidation. It does not expect to file further quarterly or annual reports.<sup class="fn"><a href="#fn-3" aria-label="Source 3">3</a></sup></p>
+      <div class="status-cta reveal" style="--d:3">
+        <a class="btn btn-ghost-light" href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926120737/tm2624733d2_8k.htm" target="_blank" rel="noopener">Read the sale 8-K</a>
+        <a class="btn btn-ghost-light" href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001720893&amp;type=&amp;dateb=&amp;owner=include&amp;count=40" target="_blank" rel="noopener">All SEC filings</a>
+      </div>
+    </div>
+    <dl class="ledger reveal" style="--d:2">
+      <div><dt>Name</dt><dd>BX Liquidation, Inc., formerly BioXcel Therapeutics, Inc., effective Nov 13, 2026<sup class="fn"><a href="#fn-3" aria-label="Source 3">3</a></sup></dd></div>
+      <div><dt>Case</dt><dd>Chapter 11 petitions filed Aug 27, 2026, U.S. Bankruptcy Court for the District of Delaware, Case No. 26-11360 (TMH)<sup class="fn"><a href="#fn-6" id="fr-6" aria-label="Source 6">6</a>,<a href="#fn-2" aria-label="Source 2">2</a></sup></dd></div>
+      <div><dt>Trading</dt><dd>Suspended on Nasdaq Sep 8, 2026; quoted on OTC Pink as BTAIQ<sup class="fn"><a href="#fn-7" id="fr-7" aria-label="Source 7">7</a>,<a href="#fn-3" aria-label="Source 3">3</a></sup></dd></div>
+      <div><dt>Officers</dt><dd>The CEO, CFO, CSO and CLO left office Oct 31, 2026; Samir Saleem, Chief Restructuring Officer, became President and Secretary<sup class="fn"><a href="#fn-2" aria-label="Source 2">2</a></sup></dd></div>
+    </dl>
   </div>
 </section>
 
@@ -865,17 +554,26 @@ table.fin tbody tr:last-child th{border-bottom:none}
 
 <footer>
   <div class="wrap">
-<div class="foot-brand"><img src="img/logo.png" alt="BioXcel Therapeutics" width="135" height="40"></div>
-<ul class="footer-links">
-  <li><a href="https://ir.bioxceltherapeutics.com/" target="_blank" rel="noopener">Official investor relations</a></li>
-  <li><a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001720893&amp;type=&amp;dateb=&amp;owner=include&amp;count=40" target="_blank" rel="noopener">SEC EDGAR filings, CIK 0001720893</a></li>
-  <li><a href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926036214/btai-20251231x10k.htm" target="_blank" rel="noopener">Form 10-K, fiscal 2025</a></li>
-  <li><a href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926095965/btai-20260630x10q.htm" target="_blank" rel="noopener">Form 10-Q, June 30, 2026</a></li>
-</ul>
-<p class="method">How this page was made: figures come from BioXcel Therapeutics&rsquo; Form 10-K for the year ended December 31, 2025 (filed March 27, 2026), its Form 10-Q for the quarter ended June 30, 2026 (filed August 13, 2026), the two earlier Forms 10-Q and the Forms 8-K listed above, and are labelled filed, company statement, computed or company site. Amounts are US dollars as filed. The product image comes from bioxceltherapeutics.com, read on October 19, 2026, and may since have changed. The newest filing on EDGAR at that date was the September 1, 2026 8-K; later events are not shown. Nothing here is a forecast, an offer, or advice about the company&rsquo;s securities.</p>
+<div class="foot-top">
+  <img class="foot-logo" src="img/logo-white.png" width="720" height="160" alt="BioXcel Therapeutics">
+  <p class="footer-links"><a href="https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=0001720893&amp;type=&amp;dateb=&amp;owner=include&amp;count=40" target="_blank" rel="noopener">SEC filings on EDGAR</a><a href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926036214/btai-20251231x10k.htm" target="_blank" rel="noopener">2025 Form 10-K</a><a href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926120737/tm2624733d2_8k.htm" target="_blank" rel="noopener">Sale 8-K, Oct 2026</a><a href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926129119/0001104659-26-129119-index.htm" target="_blank" rel="noopener">Form NT 10-Q, Nov 2026</a></p>
+</div>
+<div class="sources-wrap">
+<p class="sources-h">Sources</p>
+<ol class="sources">
+  <li id="fn-1"><a href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926036214/btai-20251231x10k.htm" target="_blank" rel="noopener">Annual report on Form 10-K</a> for 2025, filed Mar 27, 2026: company description, IGALMI&reg; approval, self-administration and launch doses, SERENITY At-Home (246 patients randomized; primary objective met), sNDA submission on Jan 14, 2026, BXCL701, OnkosXcel Therapeutics, EvolverAI</li>
+  <li id="fn-2"><a href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926120737/tm2624733d2_8k.htm" target="_blank" rel="noopener">Form 8-K, filed Oct 30, 2026</a> (event Oct 26, 2026): Chapter 11 case number, Sale Order of Oct 21, completion of the sale to Teva, assets sold and retained, upfront cash and deposit, milestone terms, repayment of the debtor-in-possession financing, officer changes effective Oct 31, 2026</li>
+  <li id="fn-3"><a href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926129119/0001104659-26-129119-index.htm" target="_blank" rel="noopener">Form NT 10-Q, filed Nov 17, 2026</a>: name change to BX Liquidation, Inc. effective Nov 13, 2026, wind-down and proposed chapter 11 plan of liquidation, OTC Pink quotation as BTAIQ, no further periodic reports expected</li>
+  <li id="fn-4"><a href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926038174/tm2610820d1_8k.htm" target="_blank" rel="noopener">Form 8-K, Apr 1, 2026</a>: FDA acceptance of the at-home supplemental New Drug Application and its PDUFA target action date</li>
+  <li id="fn-5">Company website, bioxceltherapeutics.com: product photograph and homepage captured in October 2026 for the first version of this concept; on Nov 30, 2026 the site displayed &ldquo;Web App - Unavailable&rdquo;</li>
+  <li id="fn-6"><a href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926102570/tm2624233d1_8k.htm" target="_blank" rel="noopener">Form 8-K, filed Aug 28, 2026</a>: voluntary Chapter 11 petitions filed Aug 27, 2026 in the District of Delaware</li>
+  <li id="fn-7"><a href="https://www.sec.gov/Archives/edgar/data/1720893/000110465926104106/tm2624539d1_8k.htm" target="_blank" rel="noopener">Form 8-K, Sep 1, 2026</a>: Nasdaq delisting determination and suspension of trading at the opening of business on Sep 8, 2026</li>
+</ol>
+</div>
+<p class="fls">This is an archived, independent design concept. BioXcel Therapeutics, Inc. is now BX Liquidation, Inc.; it is in Chapter 11, is winding down its affairs and does not expect to file further periodic reports. Nothing on this page is an offer, a recommendation or a statement about the value of the company's securities or about any FDA decision. Facts are as reported in the company's SEC filings, linked by number. The photograph and homepage capture are from the company's website in October 2026; the status record, timeline and perforation drawings were made for this page.</p>
     <p class="fls"><b>About this page:</b> This is an independent design concept and is not the official BioXcel Therapeutics investor relations website. It is not affiliated with, endorsed by, or maintained by BioXcel Therapeutics, Inc. Figures were assembled from public materials at a point in time and may be outdated; verify every figure against the company's official SEC filings. For official information, visit <a href="https://ir.bioxceltherapeutics.com/">ir.bioxceltherapeutics.com</a>.</p>
-    <p class="fls"><b>Forward-Looking Statements:</b> This website contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995, including statements regarding the Chapter 11 cases that BioXcel Therapeutics and two subsidiaries filed on August 27, 2026 and their outcome; the proposed sale of substantially all of its assets, including the Stalking Horse APA with Teva and any higher or otherwise better bid; the debtor-in-possession financing, including the roll-up of prepetition loans under the Credit Agreement; the FDA's review of the IGALMI at-home supplemental application; the delisting of its common stock from Nasdaq; and its ability to continue as a going concern. These statements involve known and unknown risks, uncertainties, and other factors that may cause actual results to differ materially from those expressed or implied. We undertake no obligation to update any forward-looking statements except as required by law. See the company's SEC filings, including its most recent 10-K and 10-Q, for a full discussion of risk factors.</p>
-    <p class="market-note">Market data, where shown, is delayed at least 15 minutes and provided for this concept only. Real-time quotes and official figures are available through the company's investor relations site and SEC filings. This concept page shows no live or delayed share quote. Nasdaq told the company on August 31, 2026 that it would delist the common stock, with trading to be suspended at the opening of business on September 8, 2026, and the company said it expected the stock to trade on the Pink Limited Market. EDGAR lists the symbol BTAIQ on the OTC market. The share figures stated here are the 31,305,499 shares outstanding on the cover of the June 30, 2026 Form 10-Q (as of August 11, 2026) and the warrant share counts given under the amendments; no market share price is shown.</p>
+    <p class="fls"><b>Forward-Looking Statements:</b> This website contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995, including statements regarding the Chapter 11 cases of BX Liquidation, Inc. (formerly BioXcel Therapeutics, Inc.) and its subsidiaries and the proposed chapter 11 plan of liquidation; the wind-down of the company's affairs; whether any milestone payment under the purchase agreement with Teva becomes payable, which depends on FDA action on the at-home application and on later sales; and the quotation of its common stock on the OTC Pink marketplace. These statements involve known and unknown risks, uncertainties, and other factors that may cause actual results to differ materially from those expressed or implied. We undertake no obligation to update any forward-looking statements except as required by law. See the company's SEC filings, including its most recent 10-K and 10-Q, for a full discussion of risk factors.</p>
+    <p class="market-note">Market data, where shown, is delayed at least 15 minutes and provided for this concept only. Real-time quotes and official figures are available through the company's investor relations site and SEC filings. This archived concept shows no share quote. Trading in the common stock on Nasdaq was suspended on September 8, 2026, and the stock is quoted on the OTC Pink marketplace under the symbol BTAIQ; the company changed its name to BX Liquidation, Inc. effective November 13, 2026.</p>
   </div>
 </footer>
 
